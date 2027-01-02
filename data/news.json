@@ -1,5 +1,465 @@
 [
   {
+    "id": "news-a1cd9a1e6b93",
+    "title": "Indice du Coût de Construction (ICC)",
+    "summary": "Cette information a été repérée depuis Institut National de la Statistique du Niger. Elle concerne : Indice du Coût de Construction (ICC). Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Institut National de la Statistique du Niger",
+    "sourceUrl": "https://www.stat-niger.org/?page_id=1560",
+    "sourceHome": "https://www.stat-niger.org",
+    "category": "Statistiques",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Statistiques"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-06197154cb28",
+    "title": "Indice du Commerce Extérieur (ICE)",
+    "summary": "Cette information a été repérée depuis Institut National de la Statistique du Niger. Elle concerne : Indice du Commerce Extérieur (ICE). Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Institut National de la Statistique du Niger",
+    "sourceUrl": "https://www.stat-niger.org/?page_id=1559",
+    "sourceHome": "https://www.stat-niger.org",
+    "category": "Statistiques",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Statistiques"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-92732c740523",
+    "title": "Indice Harmonisé de la Production Industrielle (IHPI)",
+    "summary": "Cette information a été repérée depuis Institut National de la Statistique du Niger. Elle concerne : Indice Harmonisé de la Production Industrielle (IHPI). Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Institut National de la Statistique du Niger",
+    "sourceUrl": "https://www.stat-niger.org/?page_id=1562",
+    "sourceHome": "https://www.stat-niger.org",
+    "category": "Statistiques",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Statistiques"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-ab02d6bd0152",
+    "title": "Plateforme Nationale des Données sur la Migration",
+    "summary": "Cette information a été repérée depuis Institut National de la Statistique du Niger. Elle concerne : Plateforme Nationale des Données sur la Migration. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Institut National de la Statistique du Niger",
+    "sourceUrl": "https://stat-niger.org/migrations/public/indicateurs",
+    "sourceHome": "https://www.stat-niger.org",
+    "category": "Statistiques",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Statistiques"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-7a747d20e5d2",
+    "title": "Conseil National de la Statistique",
+    "summary": "Cette information a été repérée depuis Institut National de la Statistique du Niger. Elle concerne : Conseil National de la Statistique. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Institut National de la Statistique du Niger",
+    "sourceUrl": "https://www.stat-niger.org/?page_id=1473",
+    "sourceHome": "https://www.stat-niger.org",
+    "category": "Statistiques",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Statistiques"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-4fd7419286c8",
+    "title": "Appels d'offres et consultations",
+    "summary": "Cette information a été repérée depuis Direction Nationale de la Météorologie du Niger. Elle concerne : Appels d'offres et consultations. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Direction Nationale de la Météorologie du Niger",
+    "sourceUrl": "https://www.niger-meteo.ne/agence/appels-doffres-et-consultations/",
+    "sourceHome": "https://www.niger-meteo.ne",
+    "category": "Météo",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.niger-meteo.ne/media/images/1.original.png",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Météo"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-b3d98c59bfa2",
+    "title": "Prévisions climatiques saisonnières",
+    "summary": "Cette information a été repérée depuis Direction Nationale de la Météorologie du Niger. Elle concerne : Prévisions climatiques saisonnières. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Direction Nationale de la Météorologie du Niger",
+    "sourceUrl": "https://www.niger-meteo.ne/nos-produits/previsions-climatiques-saisonnieres/",
+    "sourceHome": "https://www.niger-meteo.ne",
+    "category": "Météo",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.niger-meteo.ne/media/images/Women_in_the_CERNAFA_cooperative_Niger.original.jpg",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Météo"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-947fcb5e70e7",
+    "title": "Niamey : Le Président Tiani reçoit un envoyé spécial du Président de la République Algérienne",
+    "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : Niamey : Le Président Tiani reçoit un envoyé spécial du Président de la République Algérienne. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Agence Nigérienne de Presse",
+    "sourceUrl": "https://anp.ne/niamey-le-president-tiani-recoit-un-envoye-special-du-president-de-la-republique-algerienne/",
+    "sourceHome": "https://www.anp.ne",
+    "category": "Actualités",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://anp.ne/wp-content/uploads/2026/12/Tiani-696x539-2-120x86.jpg",
+    "tags": [
+      "Niger",
+      "Niamey",
+      "Actualités"
+    ],
+    "region": "Niamey",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-a703cba7e5a0",
+    "title": "Konni : deux suspects interpellés après la découverte de 6,34 kg de cannabis en provenance du Nigeria",
+    "summary": "Cette information a été repérée depuis ActuNiger. Elle concerne : Konni : deux suspects interpellés après la découverte de 6,34 kg de cannabis en provenance du Nigeria. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "ActuNiger",
+    "sourceUrl": "https://www.actuniger.com/societe/konni-deux-suspects-interpelles-apres-la-decouverte-de-6-34-kg-de-cannabis-en-provenance-du-nigeria.html",
+    "sourceHome": "https://www.actuniger.com",
+    "category": "Actualités",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.actuniger.com/cache/thumbs/45b09acf20613b193958416bb7321f12.jpg",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-bab6ab5b3aff",
+    "title": "Niger : Niamey maintient sa décision de reconduire les Mohamid à la frontière et accorde un délai supplémentaire",
+    "summary": "Cette information a été repérée depuis Niger Diaspora. Elle concerne : Niger : Niamey maintient sa décision de reconduire les Mohamid à la frontière et accorde un délai supplémentaire. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Niger Diaspora",
+    "sourceUrl": "https://www.nigerdiaspora.net/politique/niger-niamey-maintient-sa-decision-de-reconduire-les-mohamid-a-la-frontiere-et-accorde-un-delai-supplementaire",
+    "sourceHome": "https://www.nigerdiaspora.net",
+    "category": "Diaspora",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://nigerdiaspora.net/images/niger-le-ministere-de-linterieur-justifie-lexpulsion-des-mohamid-par-la-securite-nationale.jpg",
+    "tags": [
+      "Niger",
+      "Niamey",
+      "Diaspora"
+    ],
+    "region": "Niamey",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-76a1ef13c47f",
+    "title": "Niger : à Dosso, une seconde chance pour les jeunes sortis du système scolaire",
+    "summary": "Cette information a été repérée depuis Niger Diaspora. Elle concerne : Niger : à Dosso, une seconde chance pour les jeunes sortis du système scolaire. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Niger Diaspora",
+    "sourceUrl": "https://www.nigerdiaspora.net/education/niger-a-dosso-une-seconde-chance-pour-les-jeunes-sortis-du-systeme-scolaire",
+    "sourceHome": "https://www.nigerdiaspora.net",
+    "category": "Éducation",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.nigerdiaspora.net/media/yootheme/cache/27/niger-farmo-moumouni-lance-une-nouvelle-dynamique-pour-la-formation-technique-et-linsertion-des-jeunes_1_copy-2738cd3a.jpg",
+    "tags": [
+      "Niger",
+      "Dosso",
+      "Éducation"
+    ],
+    "region": "Dosso",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-0152be81c316",
+    "title": "Niger : comment le coût du transport des marchandises pèse sur le panier de la ménagère",
+    "summary": "Cette information a été repérée depuis Niger Diaspora. Elle concerne : Niger : comment le coût du transport des marchandises pèse sur le panier de la ménagère. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Niger Diaspora",
+    "sourceUrl": "https://www.nigerdiaspora.net/econonomie/niger-comment-le-cout-du-transport-des-marchandises-pese-sur-le-panier-de-la-menagere",
+    "sourceHome": "https://www.nigerdiaspora.net",
+    "category": "Diaspora",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.nigerdiaspora.net/media/yootheme/cache/ed/niger-comment-le-cout-du-transport-des-marchandises-pese-sur-le-panier-de-la-menagere-ed064c7b.jpg",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Diaspora"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-f1f67396149f",
+    "title": "Revue de presse nigérienne du 28 décembre 2026 au 3 janvier 2027 : la précarité des journalistes, le coût de la vie et la relance pétrolière à la une",
+    "summary": "Cette information a été repérée depuis Niger Diaspora. Elle concerne : Revue de presse nigérienne du 28 décembre 2026 au 3 janvier 2027 : la précarité des journalistes, le coût de la vie et la relance pétrolière à la une. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Niger Diaspora",
+    "sourceUrl": "https://www.nigerdiaspora.net/route-sef-revue-de-presse/revue-de-presse-nigerienne-du-28-decembre-2026-au-3-janvier-2027-la-precarite-des-journalistes-le-cout-de-la-vie-et-la-relance-petroliere-a-la-une",
+    "sourceHome": "https://www.nigerdiaspora.net",
+    "category": "Diaspora",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.nigerdiaspora.net/media/yootheme/cache/3c/Journaux_Niger-3cfa31e2.jpg",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Diaspora"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-2a8c0fa00099",
+    "title": "Trump says US-Israel attacks to continue; Iran vows ‘crushing’ response",
+    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : Trump says US-Israel attacks to continue; Iran vows ‘crushing’ response. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Al Jazeera Niger",
+    "sourceUrl": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+    "sourceHome": "https://www.aljazeera.com",
+    "category": "Actualités internationales",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20270102__E3TL23D__v2__HighRes__TopshotIranUsIsraelWar-1798861307.jpg?resize=1920%2C1440",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités internationales"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-926f9773c6ae",
+    "title": "Kuwait says 3 more injured from ‘Iranian aggression’",
+    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : Kuwait says 3 more injured from ‘Iranian aggression’. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Al Jazeera Niger",
+    "sourceUrl": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5301470",
+    "sourceHome": "https://www.aljazeera.com",
+    "category": "Actualités internationales",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20270102__E3TL23D__v2__HighRes__TopshotIranUsIsraelWar-1798861307.jpg?resize=1920%2C1440",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités internationales"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-7e849439dd17",
+    "title": "Cyprus says aircraft dispatched from British base after two projectiles intercepted",
+    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : Cyprus says aircraft dispatched from British base after two projectiles intercepted. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Al Jazeera Niger",
+    "sourceUrl": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5301494",
+    "sourceHome": "https://www.aljazeera.com",
+    "category": "Actualités internationales",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20270102__E3TL23D__v2__HighRes__TopshotIranUsIsraelWar-1798861307.jpg?resize=1920%2C1440",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités internationales"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-6420451c61ae",
+    "title": "Cuba’s president slams US-Israeli attacks on Iran",
+    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : Cuba’s president slams US-Israeli attacks on Iran. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Al Jazeera Niger",
+    "sourceUrl": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5301449",
+    "sourceHome": "https://www.aljazeera.com",
+    "category": "Actualités internationales",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20270102__E3TL23D__v2__HighRes__TopshotIranUsIsraelWar-1798861307.jpg?resize=1920%2C1440",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités internationales"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-d24f6ecfe773",
+    "title": "Iranian official reports 25 killed in attack on industrial site in Alborz province",
+    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : Iranian official reports 25 killed in attack on industrial site in Alborz province. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Al Jazeera Niger",
+    "sourceUrl": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5301545",
+    "sourceHome": "https://www.aljazeera.com",
+    "category": "Actualités internationales",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20270102__E3TL23D__v2__HighRes__TopshotIranUsIsraelWar-1798861307.jpg?resize=1920%2C1440",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités internationales"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-961170f7fca3",
+    "title": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : Qatar condemns Iranian drone attack on learning disabilities school in Doha. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Al Jazeera Niger",
+    "sourceUrl": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha",
+    "sourceHome": "https://www.aljazeera.com",
+    "category": "Actualités internationales",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b390cad-1798900909.jpg?resize=770%2C513&quality=80",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités internationales"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-13dd944094a4",
+    "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : An old enemy and new war: Israel returns to its decades old fight with Iran. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Al Jazeera Niger",
+    "sourceUrl": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran",
+    "sourceHome": "https://www.aljazeera.com",
+    "category": "Actualités internationales",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b391938-1798904120.jpg?resize=770%2C513&quality=80",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités internationales"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-e8ec31440ad5",
+    "title": "How Trump calculated it was time to launch strikes against Iran again",
+    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : How Trump calculated it was time to launch strikes against Iran again. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Al Jazeera Niger",
+    "sourceUrl": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again",
+    "sourceHome": "https://www.aljazeera.com",
+    "category": "Actualités internationales",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b38b409-1798878217.jpg?resize=770%2C513&quality=80",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités internationales"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-e724fdc693fa",
+    "title": "World reacts to renewed US-Israeli attacks on Iran",
+    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : World reacts to renewed US-Israeli attacks on Iran. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Al Jazeera Niger",
+    "sourceUrl": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran",
+    "sourceHome": "https://www.aljazeera.com",
+    "category": "Actualités internationales",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2027/01/AA-20270102-43517594-43517582-USISRAELI_AIRSTRIKE_HITS_SHAHID_KHARRAZI_COMPLEX_IN_TEHRAN-1798878465.jpg?resize=770%2C513&quality=80",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités internationales"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-b5741bc8a84b",
+    "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : Photos: Aftermath of US-Israeli strikes on Iran. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Al Jazeera Niger",
+    "sourceUrl": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran",
+    "sourceHome": "https://www.aljazeera.com",
+    "category": "Actualités internationales",
+    "publishedAt": "2027-01-02T16:38:15.669Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2027/01/AA-20270102-43517594-43517580-USISRAELI_AIRSTRIKE_HITS_SHAHID_KHARRAZI_COMPLEX_IN_TEHRAN-1798878459.jpg?resize=570%2C380&quality=80",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités internationales"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
     "id": "news-e36769acc03b",
     "title": "Bulletin agrohydrométéo décadaire",
     "summary": "Cette information a été repérée depuis Direction Nationale de la Météorologie du Niger. Elle concerne : Bulletin agrohydrométéo décadaire. Consultez la source originale pour lire le contenu complet.",
@@ -8,7 +468,7 @@
     "sourceHome": "https://www.niger-meteo.ne",
     "category": "Météo",
     "publishedAt": "2027-01-02T09:38:26.795Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.niger-meteo.ne/media/images/michel-isamuna-oosrKe_BcbQ-unsplash.original.jpg",
     "tags": [
       "Niger",
@@ -28,12 +488,32 @@
     "sourceHome": "https://www.niger-meteo.ne",
     "category": "Météo",
     "publishedAt": "2027-01-02T09:38:26.795Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.niger-meteo.ne/media/images/cloudy_2.original.png",
     "tags": [
       "Niger",
       "Niger",
       "Météo"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-8ac65eda9795",
+    "title": "One Year of Action in Niger: IOM Highlights Results Delivered Alongside the Government and Communities",
+    "summary": "Cette information a été repérée depuis OIM Niger. Elle concerne : One Year of Action in Niger: IOM Highlights Results Delivered Alongside the Government and Communities. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "OIM Niger",
+    "sourceUrl": "https://niger.iom.int/news/one-year-action-niger-iom-highlights-results-delivered-alongside-government-and-communities",
+    "sourceHome": "https://niger.iom.int",
+    "category": "Migration",
+    "publishedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Migration"
     ],
     "region": "Niger",
     "importance": 2,
@@ -300,26 +780,6 @@
     "isSample": false
   },
   {
-    "id": "news-8ac65eda9795",
-    "title": "One Year of Action in Niger: IOM Highlights Results Delivered Alongside the Government and Communities",
-    "summary": "Cette information a été repérée depuis OIM Niger. Elle concerne : One Year of Action in Niger: IOM Highlights Results Delivered Alongside the Government and Communities. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "OIM Niger",
-    "sourceUrl": "https://niger.iom.int/news/one-year-action-niger-iom-highlights-results-delivered-alongside-government-and-communities",
-    "sourceHome": "https://niger.iom.int",
-    "category": "Migration",
-    "publishedAt": "2027-01-02T09:38:26.795Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Migration"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
     "id": "news-bde7c1ea8638",
     "title": "Bulletin du Cadre National pour les Services Climatologiques (CNSC)",
     "summary": "Cette information a été repérée depuis Direction Nationale de la Météorologie du Niger. Elle concerne : Bulletin du Cadre National pour les Services Climatologiques (CNSC). Consultez la source originale pour lire le contenu complet.",
@@ -328,7 +788,7 @@
     "sourceHome": "https://www.niger-meteo.ne",
     "category": "Météo",
     "publishedAt": "2027-01-02T02:42:40.613Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.niger-meteo.ne/media/images/Image2.original.jpg",
     "tags": [
       "Niger",
@@ -348,7 +808,7 @@
     "sourceHome": "https://www.niger-meteo.ne",
     "category": "Météo",
     "publishedAt": "2027-01-02T02:42:40.613Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.niger-meteo.ne/media/images/90.original.png",
     "tags": [
       "Niger",
@@ -368,7 +828,7 @@
     "sourceHome": "https://www.niger-meteo.ne",
     "category": "Météo",
     "publishedAt": "2027-01-02T02:42:40.613Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.niger-meteo.ne/media/images/dr_noura.original.jpg",
     "tags": [
       "Niger",
@@ -388,7 +848,7 @@
     "sourceHome": "https://www.niger-meteo.ne",
     "category": "Météo",
     "publishedAt": "2027-01-02T02:42:40.613Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.niger-meteo.ne/media/images/2.original.png",
     "tags": [
       "Niger",
@@ -608,7 +1068,7 @@
     "sourceHome": "https://www.niger-meteo.ne",
     "category": "Météo",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.niger-meteo.ne/media/images/Lecteur_bulletin_previ_JAS_2024.original_lazy.jpg",
     "tags": [
       "Niger",
@@ -628,7 +1088,7 @@
     "sourceHome": "https://www.snis.ne",
     "category": "Santé",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://snis.ne/wp-content/uploads/elementor/thumbs/A-r357cp0vofikmjutc47j3mvce0cf3un1i7f617qgao.jpg",
     "tags": [
       "Niger",
@@ -648,7 +1108,7 @@
     "sourceHome": "https://www.snis.ne",
     "category": "Santé",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -668,7 +1128,7 @@
     "sourceHome": "https://www.snis.ne",
     "category": "Santé",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://snis.ne/wp-content/uploads/2025/05/Image-2025-05-31-101834.png",
     "tags": [
       "Niger",
@@ -688,7 +1148,7 @@
     "sourceHome": "https://www.snis.ne",
     "category": "Santé",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -708,7 +1168,7 @@
     "sourceHome": "https://www.snis.ne",
     "category": "Santé",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://snis.ne/wp-content/uploads/2023/08/ONS.png",
     "tags": [
       "Niger",
@@ -728,7 +1188,7 @@
     "sourceHome": "https://www.snis.ne",
     "category": "Santé",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://snis.ne/wp-content/uploads/2023/12/PS-revue.jpg",
     "tags": [
       "Niger",
@@ -748,7 +1208,7 @@
     "sourceHome": "https://www.sante.gouv.ne",
     "category": "Santé",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -768,7 +1228,7 @@
     "sourceHome": "https://www.sante.gouv.ne",
     "category": "Santé",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -788,7 +1248,7 @@
     "sourceHome": "https://www.sante.gouv.ne",
     "category": "Santé",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -808,7 +1268,7 @@
     "sourceHome": "https://www.sante.gouv.ne",
     "category": "Santé",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -828,7 +1288,7 @@
     "sourceHome": "https://www.sante.gouv.ne",
     "category": "Santé",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -848,7 +1308,7 @@
     "sourceHome": "https://www.anp.ne",
     "category": "Actualités",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://anp.ne/wp-content/uploads/2027/01/8fa20db7-db5d-4da6-9c2e-26e0fe6d974e-120x86.jpg",
     "tags": [
       "Niger",
@@ -868,7 +1328,7 @@
     "sourceHome": "https://www.studiokalangou.org",
     "category": "Actualités",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.studiokalangou.org/wp-content/uploads/2025/03/Penurie-de-carburant-au-Niger-la-SONIDEP-evoque-une-tension-de-stock-scaled.jpg",
     "tags": [
       "Niger",
@@ -888,7 +1348,7 @@
     "sourceHome": "https://www.studiokalangou.org",
     "category": "Actualités",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.studiokalangou.org/wp-content/uploads/2027/01/Betisier-quand-tout-ne-se-passe-pas-comme-prevu-en-studio-scaled.jpg",
     "tags": [
       "Niger",
@@ -908,7 +1368,7 @@
     "sourceHome": "https://www.lesahel.org",
     "category": "Sécurité",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -928,7 +1388,7 @@
     "sourceHome": "https://www.airinfoagadez.com",
     "category": "Actualités régionales",
     "publishedAt": "2027-01-01T22:02:44.560Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://airinfoagadez.com/wp-content/uploads/2026/12/IMG-20261217-WA0073-80x60.jpg",
     "tags": [
       "Niger",
@@ -1180,6 +1640,26 @@
     "isSample": false
   },
   {
+    "id": "news-b2ec0a1e3c14",
+    "title": "L’Algérie accueille l’exposition des œuvres des lauréats du Concours international de photojournalisme Andreï Sténine",
+    "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : L’Algérie accueille l’exposition des œuvres des lauréats du Concours international de photojournalisme Andreï Sténine. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Agence Nigérienne de Presse",
+    "sourceUrl": "https://anp.ne/lalgerie-accueille-lexposition-des-oeuvres-des-laureats-du-concours-international-de-photojournalisme-andrei-stenine/",
+    "sourceHome": "https://www.anp.ne",
+    "category": "Actualités",
+    "publishedAt": "2027-01-01T15:51:14.737Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://anp.ne/wp-content/uploads/2026/12/532effe4-93aa-45fb-ab6b-b6ed96e18dbf-120x86.jpg",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
     "id": "news-b9a7da5504d1",
     "title": "Niger en 2026, retour sur douze mois d’actualité",
     "summary": "Cette information a été repérée depuis Studio Kalangou. Elle concerne : Niger en 2026, retour sur douze mois d’actualité. Consultez la source originale pour lire le contenu complet.",
@@ -1188,7 +1668,7 @@
     "sourceHome": "https://www.studiokalangou.org",
     "category": "Actualités",
     "publishedAt": "2027-01-01T15:51:14.737Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.studiokalangou.org/wp-content/uploads/2027/01/Niger-en-2026-retour-sur-douze-mois-dactualite.jpg",
     "tags": [
       "Niger",
@@ -1208,68 +1688,8 @@
     "sourceHome": "https://www.actuniger.com",
     "category": "Gouvernement",
     "publishedAt": "2027-01-01T15:51:14.737Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://actuniger.com/cache/thumbs/b8162deff4c91fe20dc1aebe81c9366b.jpeg",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Gouvernement"
-    ],
-    "region": "Niger",
-    "importance": 4,
-    "isSample": false
-  },
-  {
-    "id": "news-73600d3d781d",
-    "title": "Niger : avec la création de NIGER-METEO, la météorologie au cœur des enjeux de souveraineté alimentaire",
-    "summary": "Cette information a été repérée depuis Niger Diaspora. Elle concerne : Niger : avec la création de NIGER-METEO, la météorologie au cœur des enjeux de souveraineté alimentaire. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Niger Diaspora",
-    "sourceUrl": "https://www.nigerdiaspora.net/environnement-niger/niger-avec-la-creation-de-niger-meteo-la-meteorologie-au-coeur-des-enjeux-de-souverainete-alimentaire",
-    "sourceHome": "https://www.nigerdiaspora.net",
-    "category": "Météo",
-    "publishedAt": "2027-01-01T15:51:14.737Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://www.nigerdiaspora.net/media/yootheme/cache/ca/niger-avec-la-creation-de-niger-meteo-la-meteorologie-au-coeur-des-enjeux-de-souverainete-alimentaire-ca60378a.jpg",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Météo"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-0da3931556b2",
-    "title": "Niger : Global Aviation prévoit d’investir 44,8 milliards de FCFA dans le transport aérien",
-    "summary": "Cette information a été repérée depuis Niger Diaspora. Elle concerne : Niger : Global Aviation prévoit d’investir 44,8 milliards de FCFA dans le transport aérien. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Niger Diaspora",
-    "sourceUrl": "https://www.nigerdiaspora.net/econonomie/niger-global-aviation-prevoit-dinvestir-44-8-milliards-de-fcfa-dans-le-transport-aerien",
-    "sourceHome": "https://www.nigerdiaspora.net",
-    "category": "Diaspora",
-    "publishedAt": "2027-01-01T15:51:14.737Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://www.nigerdiaspora.net/media/yootheme/cache/56/Global_Aviation-560ae2c3.jpg",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Diaspora"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-94533eb299e6",
-    "title": "Conseil des ministres au Niger du 31 décembre 2026 : 44,8 milliards de FCFA annoncés dans le transport aérien et création de NIGER-METEO",
-    "summary": "Cette information a été repérée depuis Niger Diaspora. Elle concerne : Conseil des ministres au Niger du 31 décembre 2026 : 44,8 milliards de FCFA annoncés dans le transport aérien et création de NIGER-METEO. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Niger Diaspora",
-    "sourceUrl": "https://www.nigerdiaspora.net/politique/conseil-des-ministres-au-niger-du-31-decembre-2026-44-8-milliards-de-fcfa-annonces-dans-le-transport-aerien-et-creation-de-niger-meteo",
-    "sourceHome": "https://www.nigerdiaspora.net",
-    "category": "Gouvernement",
-    "publishedAt": "2027-01-01T15:51:14.737Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://www.nigerdiaspora.net/media/yootheme/cache/4b/conseil-des-ministres-au-niger-du-31-decembre--4b1587d9.jpg",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.actuniger.com/cache/thumbs/12380ce460737d160aa8f8575e5b96f4.jpeg",
     "tags": [
       "Niger",
       "Niger",
@@ -1288,7 +1708,67 @@
     "sourceHome": "https://www.nigerdiaspora.net",
     "category": "Gouvernement",
     "publishedAt": "2027-01-01T15:51:14.737Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://nigerdiaspora.net/images/01_Poltique/conseil-des-ministres-au-niger-du-31-decembre-.jpg",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Gouvernement"
+    ],
+    "region": "Niger",
+    "importance": 4,
+    "isSample": false
+  },
+  {
+    "id": "news-73600d3d781d",
+    "title": "Niger : avec la création de NIGER-METEO, la météorologie au cœur des enjeux de souveraineté alimentaire",
+    "summary": "Cette information a été repérée depuis Niger Diaspora. Elle concerne : Niger : avec la création de NIGER-METEO, la météorologie au cœur des enjeux de souveraineté alimentaire. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Niger Diaspora",
+    "sourceUrl": "https://www.nigerdiaspora.net/environnement-niger/niger-avec-la-creation-de-niger-meteo-la-meteorologie-au-coeur-des-enjeux-de-souverainete-alimentaire",
+    "sourceHome": "https://www.nigerdiaspora.net",
+    "category": "Météo",
+    "publishedAt": "2027-01-01T15:51:14.737Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://nigerdiaspora.net/images/01_Poltique/conseil-des-ministres-au-niger-du-31-decembre-.jpg",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Météo"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-0da3931556b2",
+    "title": "Niger : Global Aviation prévoit d’investir 44,8 milliards de FCFA dans le transport aérien",
+    "summary": "Cette information a été repérée depuis Niger Diaspora. Elle concerne : Niger : Global Aviation prévoit d’investir 44,8 milliards de FCFA dans le transport aérien. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Niger Diaspora",
+    "sourceUrl": "https://www.nigerdiaspora.net/econonomie/niger-global-aviation-prevoit-dinvestir-44-8-milliards-de-fcfa-dans-le-transport-aerien",
+    "sourceHome": "https://www.nigerdiaspora.net",
+    "category": "Diaspora",
+    "publishedAt": "2027-01-01T15:51:14.737Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://nigerdiaspora.net/images/01_Poltique/conseil-des-ministres-au-niger-du-31-decembre-.jpg",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Diaspora"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-94533eb299e6",
+    "title": "Conseil des ministres au Niger du 31 décembre 2026 : 44,8 milliards de FCFA annoncés dans le transport aérien et création de NIGER-METEO",
+    "summary": "Cette information a été repérée depuis Niger Diaspora. Elle concerne : Conseil des ministres au Niger du 31 décembre 2026 : 44,8 milliards de FCFA annoncés dans le transport aérien et création de NIGER-METEO. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Niger Diaspora",
+    "sourceUrl": "https://www.nigerdiaspora.net/politique/conseil-des-ministres-au-niger-du-31-decembre-2026-44-8-milliards-de-fcfa-annonces-dans-le-transport-aerien-et-creation-de-niger-meteo",
+    "sourceHome": "https://www.nigerdiaspora.net",
+    "category": "Gouvernement",
+    "publishedAt": "2027-01-01T15:51:14.737Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://nigerdiaspora.net/images/01_Poltique/conseil-des-ministres-au-niger-du-31-decembre-.jpg",
     "tags": [
       "Niger",
@@ -1334,26 +1814,6 @@
       "Niger",
       "Niger",
       "Actualités internationales"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-b2ec0a1e3c14",
-    "title": "L’Algérie accueille l’exposition des œuvres des lauréats du Concours international de photojournalisme Andreï Sténine",
-    "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : L’Algérie accueille l’exposition des œuvres des lauréats du Concours international de photojournalisme Andreï Sténine. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Agence Nigérienne de Presse",
-    "sourceUrl": "https://anp.ne/lalgerie-accueille-lexposition-des-oeuvres-des-laureats-du-concours-international-de-photojournalisme-andrei-stenine/",
-    "sourceHome": "https://www.anp.ne",
-    "category": "Actualités",
-    "publishedAt": "2027-01-01T15:51:14.737Z",
-    "collectedAt": "2027-01-01T15:51:14.737Z",
-    "imageUrl": "https://anp.ne/wp-content/uploads/2026/12/532effe4-93aa-45fb-ab6b-b6ed96e18dbf-120x86.jpg",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités"
     ],
     "region": "Niger",
     "importance": 2,
@@ -1608,7 +2068,7 @@
     "sourceHome": "https://www.sante.gouv.ne",
     "category": "Santé",
     "publishedAt": "2027-01-01T07:02:33.016Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -1628,7 +2088,7 @@
     "sourceHome": "https://www.sante.gouv.ne",
     "category": "Santé",
     "publishedAt": "2027-01-01T07:02:33.016Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -1648,7 +2108,7 @@
     "sourceHome": "https://www.nigerinter.com",
     "category": "Gouvernement",
     "publishedAt": "2027-01-01T07:02:33.016Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://nigerinter.com/wp-content/uploads/2026/09/CM-CNSP2026-360x240.jpg",
     "tags": [
       "Niger",
@@ -1828,7 +2288,7 @@
     "sourceHome": "https://www.lesahel.org",
     "category": "Sécurité",
     "publishedAt": "2027-01-01T00:10:54.223Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.lesahel.org/wp-content/uploads/2026/12/D7-rotated-e1798743784805-1024x454.jpg",
     "tags": [
       "Niger",
@@ -1848,8 +2308,8 @@
     "sourceHome": "https://www.actuniger.com",
     "category": "Économie",
     "publishedAt": "2027-01-01T00:10:54.223Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://actuniger.com/cache/thumbs/57e8df2455c4bc5a84aa8086f9cdd54f.jpg",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.actuniger.com/cache/thumbs/57e8df2455c4bc5a84aa8086f9cdd54f.jpg",
     "tags": [
       "Niger",
       "Niger",
@@ -1868,7 +2328,7 @@
     "sourceHome": "https://www.fao.org",
     "category": "Agriculture",
     "publishedAt": "2027-01-01T00:10:54.223Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.fao.org/media/images/homepagelibraries/data/100womencard.jpg?sfvrsn=76f9eee1_12",
     "tags": [
       "Niger",
@@ -2088,7 +2548,7 @@
     "sourceHome": "https://www.studiokalangou.org",
     "category": "Actualités",
     "publishedAt": "2026-12-31T18:49:41.185Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.studiokalangou.org/wp-content/uploads/2025/03/Kilichi.jpg",
     "tags": [
       "Niger",
@@ -2108,7 +2568,7 @@
     "sourceHome": "https://www.lesahel.org",
     "category": "Actualités",
     "publishedAt": "2026-12-31T18:49:41.185Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.lesahel.org/media-lonimed-salue-les-decisions-prises-par-lonc-pour-renforcer-la-regulation-du-secteur/PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjQ1MSIgdmlld0JveD0iMCAwIDEwMjQgNDUxIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==",
     "tags": [
       "Niger",
@@ -2128,8 +2588,8 @@
     "sourceHome": "https://www.nigerdiaspora.net",
     "category": "Diaspora",
     "publishedAt": "2026-12-31T18:49:41.185Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://www.nigerdiaspora.net/media/yootheme/cache/c5/societe-niger_le-niger-au-tournant-de-2027-les-acquis-les-defis-et-les-enseignements-dune-annee-de-transformations-c563534c.jpg",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://nigerdiaspora.net/images/01_Poltique/conseil-des-ministres-au-niger-du-31-decembre-.jpg",
     "tags": [
       "Niger",
       "Niger",
@@ -2148,7 +2608,7 @@
     "sourceHome": "https://www.fao.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-31T18:49:41.185Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.fao.org/media/images/homepagelibraries/data/mappingfoodsafety.png?sfvrsn=873148a7_2",
     "tags": [
       "Niger",
@@ -2428,7 +2888,7 @@
     "sourceHome": "https://www.snis.ne",
     "category": "Santé",
     "publishedAt": "2026-12-31T11:02:56.324Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -2448,7 +2908,7 @@
     "sourceHome": "https://www.snis.ne",
     "category": "Santé",
     "publishedAt": "2026-12-31T11:02:56.324Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -2468,7 +2928,7 @@
     "sourceHome": "https://www.sante.gouv.ne",
     "category": "Santé",
     "publishedAt": "2026-12-31T11:02:56.324Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -2488,7 +2948,7 @@
     "sourceHome": "https://www.sante.gouv.ne",
     "category": "Santé",
     "publishedAt": "2026-12-31T11:02:56.324Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -2508,7 +2968,7 @@
     "sourceHome": "https://www.sante.gouv.ne",
     "category": "Santé",
     "publishedAt": "2026-12-31T11:02:56.324Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -2528,7 +2988,7 @@
     "sourceHome": "https://www.bceao.int",
     "category": "Gouvernement",
     "publishedAt": "2026-12-31T11:02:56.324Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.bceao.int/sites/default/files/inline-images/bceao_share_0.png",
     "tags": [
       "Niger",
@@ -2548,7 +3008,7 @@
     "sourceHome": "https://www.lesahel.org",
     "category": "Actualités",
     "publishedAt": "2026-12-31T11:02:56.324Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.lesahel.org/wp-content/uploads/2026/12/NEP1566-1.jpg",
     "tags": [
       "Niger",
@@ -2568,7 +3028,7 @@
     "sourceHome": "https://www.lesahel.org",
     "category": "Actualités",
     "publishedAt": "2026-12-31T11:02:56.324Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.lesahel.org/wp-content/uploads/2026/12/BBB_IIM2379.jpg",
     "tags": [
       "Niger",
@@ -2588,7 +3048,7 @@
     "sourceHome": "https://www.lesahel.org",
     "category": "Diaspora",
     "publishedAt": "2026-12-31T11:02:56.324Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.lesahel.org/wp-content/uploads/2026/12/IMG_0784.jpg",
     "tags": [
       "Niger",
@@ -2608,7 +3068,7 @@
     "sourceHome": "https://www.lesahel.org",
     "category": "Actualités",
     "publishedAt": "2026-12-31T11:02:56.324Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.lesahel.org/wp-content/uploads/2026/12/BBB_NEP3605.jpg",
     "tags": [
       "Niger",
@@ -2628,7 +3088,7 @@
     "sourceHome": "https://www.lesahel.org",
     "category": "Actualités",
     "publishedAt": "2026-12-31T11:02:56.324Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.lesahel.org/renforcement-des-capacites-energetiques-pose-de-la-premiere-pierre-pour-la-construction-dune-centrale-solaire-de-20-mwc-a-maradi/PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1NjciIGhlaWdodD0iMjU1IiB2aWV3Qm94PSIwIDAgNTY3IDI1NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
     "tags": [
       "Niger",
@@ -2928,7 +3388,7 @@
     "sourceHome": "https://www.bceao.int",
     "category": "Économie",
     "publishedAt": "2026-12-31T03:07:12.104Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.bceao.int/sites/default/files/inline-images/bceao_share_0.png",
     "tags": [
       "Niger",
@@ -2948,7 +3408,7 @@
     "sourceHome": "https://www.bceao.int",
     "category": "Économie",
     "publishedAt": "2026-12-31T03:07:12.104Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.bceao.int/sites/default/files/inline-images/bceao_share_0.png",
     "tags": [
       "Niger",
@@ -2968,7 +3428,7 @@
     "sourceHome": "https://www.bceao.int",
     "category": "Économie",
     "publishedAt": "2026-12-31T03:07:12.104Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.bceao.int/sites/default/files/inline-images/bceao_share_0.png",
     "tags": [
       "Niger",
@@ -2988,7 +3448,7 @@
     "sourceHome": "https://www.bceao.int",
     "category": "Économie",
     "publishedAt": "2026-12-31T03:07:12.104Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.bceao.int/sites/default/files/inline-images/bceao_share_0.png",
     "tags": [
       "Niger",
@@ -3008,7 +3468,7 @@
     "sourceHome": "https://www.bceao.int",
     "category": "Économie",
     "publishedAt": "2026-12-31T03:07:12.104Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.bceao.int/sites/default/files/inline-images/CPM-Juin-2025.jpg",
     "tags": [
       "Niger",
@@ -3028,7 +3488,7 @@
     "sourceHome": "https://www.nigerinter.com",
     "category": "Actualités",
     "publishedAt": "2026-12-31T03:07:12.104Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://nigerinter.com/wp-content/uploads/2026/12/Une-Nigertech.jpg",
     "tags": [
       "Niger",
@@ -3048,7 +3508,7 @@
     "sourceHome": "https://www.nigerinter.com",
     "category": "Actualités",
     "publishedAt": "2026-12-31T03:07:12.104Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://nigerinter.com/wp-content/uploads/2024/11/RAFFINERIE-360x240.jpeg",
     "tags": [
       "Niger",
@@ -3068,7 +3528,7 @@
     "sourceHome": "https://www.nigerinter.com",
     "category": "Sécurité",
     "publishedAt": "2026-12-31T03:07:12.104Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://nigerinter.com/wp-content/uploads/2025/02/IM-FAN-1-360x240.jpg",
     "tags": [
       "Niger",
@@ -3088,7 +3548,7 @@
     "sourceHome": "https://www.nigerinter.com",
     "category": "Actualités",
     "publishedAt": "2026-12-31T03:07:12.104Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://nigerinter.com/wp-content/uploads/2026/12/Kalla-360x240.png",
     "tags": [
       "Niger",
@@ -3108,7 +3568,7 @@
     "sourceHome": "https://www.nigerinter.com",
     "category": "Actualités",
     "publishedAt": "2026-12-31T03:07:12.104Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://nigerinter.com/wp-content/uploads/2025/12/AES-mali-360x240.jpg",
     "tags": [
       "Niger",
@@ -3128,7 +3588,7 @@
     "sourceHome": "https://www.nigerinter.com",
     "category": "Actualités",
     "publishedAt": "2026-12-31T03:07:12.104Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://nigerinter.com/wp-content/uploads/2026/10/ccr-niger-1-360x240.jpeg",
     "tags": [
       "Niger",
@@ -3148,7 +3608,7 @@
     "sourceHome": "https://www.nigerinter.com",
     "category": "Actualités",
     "publishedAt": "2026-12-31T03:07:12.104Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://nigerinter.com/wp-content/uploads/2023/04/gorou-banda-360x240.jpeg",
     "tags": [
       "Niger",
@@ -3368,12 +3828,32 @@
     "sourceHome": "https://www.bceao.int",
     "category": "Économie",
     "publishedAt": "2026-12-30T22:31:15.033Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.bceao.int/sites/default/files/inline-images/CPM-Juin-2025.jpg",
     "tags": [
       "Niger",
       "Niger",
       "Économie"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-b6ae230d8e69",
+    "title": "Le Conseil national de la statistique tient sa première session au titre de l’année 2026",
+    "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : Le Conseil national de la statistique tient sa première session au titre de l’année 2026. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Agence Nigérienne de Presse",
+    "sourceUrl": "https://anp.ne/le-conseil-national-de-la-statistique-tient-sa-premiere-session-au-titre-de-lannee-2026/",
+    "sourceHome": "https://www.anp.ne",
+    "category": "Actualités",
+    "publishedAt": "2026-12-30T22:31:15.033Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://anp.ne/wp-content/plugins/epic-news-element/assets/img/jeg-empty.png",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités"
     ],
     "region": "Niger",
     "importance": 2,
@@ -3388,7 +3868,7 @@
     "sourceHome": "https://www.studiokalangou.org",
     "category": "Actualités",
     "publishedAt": "2026-12-30T22:31:15.033Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -3408,7 +3888,7 @@
     "sourceHome": "https://www.studiokalangou.org",
     "category": "Actualités",
     "publishedAt": "2026-12-30T22:31:15.033Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -3416,26 +3896,6 @@
       "Actualités"
     ],
     "region": "Diffa",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-bb34ae0ca517",
-    "title": "Burkina : plus de 300 milliards de FCFA récoltés par le Fonds de soutien patriotique en 2026",
-    "summary": "Cette information a été repérée depuis ActuNiger. Elle concerne : Burkina : plus de 300 milliards de FCFA récoltés par le Fonds de soutien patriotique en 2026. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "ActuNiger",
-    "sourceUrl": "https://www.actuniger.com/international/burkina-plus-de-300-milliards-de-fcfa-recoltes-par-le-fonds-de-soutien-patriotique-en-2026.html",
-    "sourceHome": "https://www.actuniger.com",
-    "category": "Actualités",
-    "publishedAt": "2026-12-30T22:31:15.033Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://actuniger.com/cache/thumbs/b56b56b739e26c64817e7f40614f6957.jpg",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités"
-    ],
-    "region": "Niger",
     "importance": 2,
     "isSample": false
   },
@@ -3448,8 +3908,28 @@
     "sourceHome": "https://www.actuniger.com",
     "category": "Actualités",
     "publishedAt": "2026-12-30T22:31:15.033Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://actuniger.com/cache/thumbs/f26a029c22a8363c6359028c2210c01b.jpg",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.actuniger.com/cache/thumbs/f26a029c22a8363c6359028c2210c01b.jpg",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-bb34ae0ca517",
+    "title": "Burkina : plus de 300 milliards de FCFA récoltés par le Fonds de soutien patriotique en 2026",
+    "summary": "Cette information a été repérée depuis ActuNiger. Elle concerne : Burkina : plus de 300 milliards de FCFA récoltés par le Fonds de soutien patriotique en 2026. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "ActuNiger",
+    "sourceUrl": "https://www.actuniger.com/international/burkina-plus-de-300-milliards-de-fcfa-recoltes-par-le-fonds-de-soutien-patriotique-en-2026.html",
+    "sourceHome": "https://www.actuniger.com",
+    "category": "Actualités",
+    "publishedAt": "2026-12-30T22:31:15.033Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.actuniger.com/cache/thumbs/60c1da90d4d4a506a23e693042aa7309.jpg",
     "tags": [
       "Niger",
       "Niger",
@@ -3468,12 +3948,32 @@
     "sourceHome": "https://www.actuniger.com",
     "category": "Sécurité",
     "publishedAt": "2026-12-30T22:31:15.033Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://actuniger.com/cache/thumbs/0726a661676786102adfea3f73758385.jpg",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.actuniger.com/cache/thumbs/0726a661676786102adfea3f73758385.jpg",
     "tags": [
       "Niger",
       "Niger",
       "Sécurité"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-e178fc30db70",
+    "title": "Agadem : 1 milliard USD, 36 forages et 25% de sous-traitance locale pour 2027…",
+    "summary": "Cette information a été repérée depuis Tamtaminfo. Elle concerne : Agadem : 1 milliard USD, 36 forages et 25% de sous-traitance locale pour 2027…. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Tamtaminfo",
+    "sourceUrl": "https://tamtaminfo.com/agadem-1-milliard-usd-36-forages-et-25-de-sous-traitance-locale-pour-2027/",
+    "sourceHome": "https://www.tamtaminfo.com",
+    "category": "Actualités",
+    "publishedAt": "2026-12-30T22:31:15.033Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://tamtaminfo.com/wp-content/uploads/2026/12/FB_IMG_1798532899851.jpg",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités"
     ],
     "region": "Niger",
     "importance": 2,
@@ -3494,26 +3994,6 @@
       "Niger",
       "Niger",
       "Agriculture"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-e178fc30db70",
-    "title": "Agadem : 1 milliard USD, 36 forages et 25% de sous-traitance locale pour 2027…",
-    "summary": "Cette information a été repérée depuis Tamtaminfo. Elle concerne : Agadem : 1 milliard USD, 36 forages et 25% de sous-traitance locale pour 2027…. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Tamtaminfo",
-    "sourceUrl": "https://tamtaminfo.com/agadem-1-milliard-usd-36-forages-et-25-de-sous-traitance-locale-pour-2027/",
-    "sourceHome": "https://www.tamtaminfo.com",
-    "category": "Actualités",
-    "publishedAt": "2026-12-30T22:31:15.033Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://tamtaminfo.com/wp-content/uploads/2026/12/FB_IMG_1798532899851.jpg",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités"
     ],
     "region": "Niger",
     "importance": 2,
@@ -3700,26 +4180,6 @@
     "isSample": false
   },
   {
-    "id": "news-b6ae230d8e69",
-    "title": "Le Conseil national de la statistique tient sa première session au titre de l’année 2026",
-    "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : Le Conseil national de la statistique tient sa première session au titre de l’année 2026. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Agence Nigérienne de Presse",
-    "sourceUrl": "https://anp.ne/le-conseil-national-de-la-statistique-tient-sa-premiere-session-au-titre-de-lannee-2026/",
-    "sourceHome": "https://www.anp.ne",
-    "category": "Actualités",
-    "publishedAt": "2026-12-30T22:31:15.033Z",
-    "collectedAt": "2026-12-31T03:07:12.104Z",
-    "imageUrl": "https://anp.ne/wp-content/plugins/epic-news-element/assets/img/jeg-empty.png",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
     "id": "news-74b3145cd539",
     "title": "Sabre National Kokowa Zinder 2026: les Demi finales et la Grande finale programmées exceptionnellement en matinée ce dimanche",
     "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : Sabre National Kokowa Zinder 2026: les Demi finales et la Grande finale programmées exceptionnellement en matinée ce dimanche. Consultez la source originale pour lire le contenu complet.",
@@ -3900,6 +4360,26 @@
     "isSample": false
   },
   {
+    "id": "news-79bd8613a628",
+    "title": "Campagne Numérique de Vaccination au Niger",
+    "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : Campagne Numérique de Vaccination au Niger. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Agence Nigérienne de Presse",
+    "sourceUrl": "https://anp.ne/campagne-numerique-de-vaccination-au-niger-6/",
+    "sourceHome": "https://www.anp.ne",
+    "category": "Santé",
+    "publishedAt": "2026-12-30T16:36:56.475Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://anp.ne/wp-content/plugins/epic-news-element/assets/img/jeg-empty.png",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Santé"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
     "id": "news-1853f99cb310",
     "title": "Secteur agro-pastoral : 2026, l’année du cap vers la modernisation et la souveraineté alimentaire",
     "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : Secteur agro-pastoral : 2026, l’année du cap vers la modernisation et la souveraineté alimentaire. Consultez la source originale pour lire le contenu complet.",
@@ -3908,7 +4388,7 @@
     "sourceHome": "https://www.anp.ne",
     "category": "Actualités",
     "publishedAt": "2026-12-30T16:36:56.475Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://anp.ne/wp-content/plugins/epic-news-element/assets/img/jeg-empty.png",
     "tags": [
       "Niger",
@@ -3928,8 +4408,8 @@
     "sourceHome": "https://www.actuniger.com",
     "category": "Sécurité",
     "publishedAt": "2026-12-30T16:36:56.475Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://actuniger.com/cache/thumbs/35e0dae918a4230541e243eeef691e1e.jpg",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.actuniger.com/cache/thumbs/35e0dae918a4230541e243eeef691e1e.jpg",
     "tags": [
       "Niger",
       "Niger",
@@ -3948,8 +4428,8 @@
     "sourceHome": "https://www.actuniger.com",
     "category": "Éducation",
     "publishedAt": "2026-12-30T16:36:56.475Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://actuniger.com/cache/thumbs/ccc5dfee2c6725295f0390c065597df6.jpg",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.actuniger.com/cache/thumbs/ccc5dfee2c6725295f0390c065597df6.jpg",
     "tags": [
       "Niger",
       "Niamey",
@@ -3968,12 +4448,72 @@
     "sourceHome": "https://www.tamtaminfo.com",
     "category": "Actualités",
     "publishedAt": "2026-12-30T16:36:56.475Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://tamtaminfo.com/wp-content/uploads/2026/12/images-2.jpeg",
     "tags": [
       "Niger",
       "Niger",
       "Actualités"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-a8f22e77fb81",
+    "title": "https://www.worldbank.org/en/news/immersive-story/2026/12/16/what-development-makes-possible-2026-in-review",
+    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://www.worldbank.org/en/news/immersive-story/2026/12/16/what-development-makes-possible-2026-in-review. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Banque mondiale Niger",
+    "sourceUrl": "https://www.worldbank.org/en/news/immersive-story/2026/12/16/what-development-makes-possible-2026-in-review",
+    "sourceHome": "https://www.worldbank.org",
+    "category": "Développement",
+    "publishedAt": "2026-12-30T16:36:56.475Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.worldbank.org/en/news/immersive-story/2026/12/16/media_1d4d1dc59b66eb08add7964e6a399ee9cda5bee97.avif?width=1200&format=pjpg&optimize=medium",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Développement"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-ed8f42af59a3",
+    "title": "https://www.worldbank.org/en/news/immersive-story/2026/12/16/from-data-to-dinner-how-ida-turns-data-into-famine-prevention",
+    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://www.worldbank.org/en/news/immersive-story/2026/12/16/from-data-to-dinner-how-ida-turns-data-into-famine-prevention. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Banque mondiale Niger",
+    "sourceUrl": "https://www.worldbank.org/en/news/immersive-story/2026/12/16/from-data-to-dinner-how-ida-turns-data-into-famine-prevention",
+    "sourceHome": "https://www.worldbank.org",
+    "category": "Développement",
+    "publishedAt": "2026-12-30T16:36:56.475Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.worldbank.org/default-meta-image.png?width=1200&format=pjpg&optimize=medium",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Développement"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-17a4a7f33575",
+    "title": "https://blogs.worldbank.org/en/voices/closing-the-skills-gap--building-future-skills-for-the-world-s-w",
+    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://blogs.worldbank.org/en/voices/closing-the-skills-gap--building-future-skills-for-the-world-s-w. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Banque mondiale Niger",
+    "sourceUrl": "https://blogs.worldbank.org/en/voices/closing-the-skills-gap--building-future-skills-for-the-world-s-w",
+    "sourceHome": "https://www.worldbank.org",
+    "category": "Développement",
+    "publishedAt": "2026-12-30T16:36:56.475Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://s7d1.scene7.com/is/image/wbcollab/ifc-ar17-p22-23-v2-36519424314-o?qlt=90&hei=630&wid=1200&fit=hfit",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Développement"
     ],
     "region": "Niger",
     "importance": 2,
@@ -3994,86 +4534,6 @@
       "Niger",
       "Niger",
       "Données"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-a8f22e77fb81",
-    "title": "https://www.worldbank.org/en/news/immersive-story/2026/12/16/what-development-makes-possible-2026-in-review",
-    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://www.worldbank.org/en/news/immersive-story/2026/12/16/what-development-makes-possible-2026-in-review. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Banque mondiale Niger",
-    "sourceUrl": "https://www.worldbank.org/en/news/immersive-story/2026/12/16/what-development-makes-possible-2026-in-review",
-    "sourceHome": "https://www.worldbank.org",
-    "category": "Développement",
-    "publishedAt": "2026-12-30T16:36:56.475Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://www.worldbank.org/en/news/immersive-story/2026/12/16/media_1d4d1dc59b66eb08add7964e6a399ee9cda5bee97.avif?width=1200&format=pjpg&optimize=medium",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Développement"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-ed8f42af59a3",
-    "title": "https://www.worldbank.org/en/news/immersive-story/2026/12/16/from-data-to-dinner-how-ida-turns-data-into-famine-prevention",
-    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://www.worldbank.org/en/news/immersive-story/2026/12/16/from-data-to-dinner-how-ida-turns-data-into-famine-prevention. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Banque mondiale Niger",
-    "sourceUrl": "https://www.worldbank.org/en/news/immersive-story/2026/12/16/from-data-to-dinner-how-ida-turns-data-into-famine-prevention",
-    "sourceHome": "https://www.worldbank.org",
-    "category": "Développement",
-    "publishedAt": "2026-12-30T16:36:56.475Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://www.worldbank.org/default-meta-image.png?width=1200&format=pjpg&optimize=medium",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Développement"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-17a4a7f33575",
-    "title": "https://blogs.worldbank.org/en/voices/closing-the-skills-gap--building-future-skills-for-the-world-s-w",
-    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://blogs.worldbank.org/en/voices/closing-the-skills-gap--building-future-skills-for-the-world-s-w. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Banque mondiale Niger",
-    "sourceUrl": "https://blogs.worldbank.org/en/voices/closing-the-skills-gap--building-future-skills-for-the-world-s-w",
-    "sourceHome": "https://www.worldbank.org",
-    "category": "Développement",
-    "publishedAt": "2026-12-30T16:36:56.475Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://s7d1.scene7.com/is/image/wbcollab/ifc-ar17-p22-23-v2-36519424314-o?qlt=90&hei=630&wid=1200&fit=hfit",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Développement"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-79bd8613a628",
-    "title": "Campagne Numérique de Vaccination au Niger",
-    "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : Campagne Numérique de Vaccination au Niger. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Agence Nigérienne de Presse",
-    "sourceUrl": "https://anp.ne/campagne-numerique-de-vaccination-au-niger-6/",
-    "sourceHome": "https://www.anp.ne",
-    "category": "Santé",
-    "publishedAt": "2026-12-30T16:36:56.475Z",
-    "collectedAt": "2026-12-31T11:02:56.324Z",
-    "imageUrl": "https://anp.ne/wp-content/plugins/epic-news-element/assets/img/jeg-empty.png",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Santé"
     ],
     "region": "Niger",
     "importance": 2,
@@ -4488,7 +4948,7 @@
     "sourceHome": "https://www.stat-niger.org",
     "category": "Statistiques",
     "publishedAt": "2026-12-30T08:41:44.345Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -4508,7 +4968,7 @@
     "sourceHome": "https://www.anp.ne",
     "category": "Santé",
     "publishedAt": "2026-12-30T08:41:44.345Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://anp.ne/wp-content/uploads/2026/12/9f977291b39415c2ac85c47ab04b4e36-3-120x86.png",
     "tags": [
       "Niger",
@@ -4528,12 +4988,32 @@
     "sourceHome": "https://www.nigerdiaspora.net",
     "category": "Diaspora",
     "publishedAt": "2026-12-30T08:41:44.345Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://nigerdiaspora.net/images/01_Poltique/conseil-des-ministres-au-niger-du-31-decembre-.jpg",
     "tags": [
       "Niger",
       "Niger",
       "Diaspora"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-dffb2f7d2480",
+    "title": "Niger: EU Urged to Demand Release of Ousted Niger Leader Before Engaging With Junta(RFI)",
+    "summary": "Cette information a été repérée depuis AllAfrica Niger. Elle concerne : Niger: EU Urged to Demand Release of Ousted Niger Leader Before Engaging With Junta(RFI). Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "AllAfrica Niger",
+    "sourceUrl": "https://allafrica.com/stories/202612170041.html",
+    "sourceHome": "https://allafrica.com/niger",
+    "category": "Actualités internationales",
+    "publishedAt": "2026-12-30T08:41:44.345Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités internationales"
     ],
     "region": "Niger",
     "importance": 2,
@@ -4634,26 +5114,6 @@
       "Niger",
       "Niger",
       "Données"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-dffb2f7d2480",
-    "title": "Niger: EU Urged to Demand Release of Ousted Niger Leader Before Engaging With Junta(RFI)",
-    "summary": "Cette information a été repérée depuis AllAfrica Niger. Elle concerne : Niger: EU Urged to Demand Release of Ousted Niger Leader Before Engaging With Junta(RFI). Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "AllAfrica Niger",
-    "sourceUrl": "https://allafrica.com/stories/202612170041.html",
-    "sourceHome": "https://allafrica.com/niger",
-    "category": "Actualités internationales",
-    "publishedAt": "2026-12-30T08:41:44.345Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités internationales"
     ],
     "region": "Niger",
     "importance": 2,
@@ -4920,6 +5380,146 @@
     "isSample": false
   },
   {
+    "id": "news-f610f0f9f00f",
+    "title": "https://delivery-p136806-e1377844.adobeaemcloud.com/adobe/assets/urn:aaid:aem:52d2acec-389f-4673-a40d-94ed025efbb1/as/Partnerships%20homepage.jpg",
+    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://delivery-p136806-e1377844.adobeaemcloud.com/adobe/assets/urn:aaid:aem:52d2acec-389f-4673-a40d-94ed025efbb1/as/Partnerships%20homepage.jpg. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Banque mondiale Niger",
+    "sourceUrl": "https://delivery-p136806-e1377844.adobeaemcloud.com/adobe/assets/urn:aaid:aem:52d2acec-389f-4673-a40d-94ed025efbb1/as/Partnerships%20homepage.jpg",
+    "sourceHome": "https://www.worldbank.org",
+    "category": "Développement",
+    "publishedAt": "2026-12-30T01:31:32.898Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Développement"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-9956da3dc4f5",
+    "title": "https://www.worldbank.org/ext/en/jobs",
+    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://www.worldbank.org/ext/en/jobs. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Banque mondiale Niger",
+    "sourceUrl": "https://www.worldbank.org/ext/en/jobs",
+    "sourceHome": "https://www.worldbank.org",
+    "category": "Développement",
+    "publishedAt": "2026-12-30T01:31:32.898Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.worldbank.org/ext/en/media_131cf3486463f793995c3e8fd5901583f4d281270.avif?width=1200&format=pjpg&optimize=medium",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Développement"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-235677c85bf5",
+    "title": "https://www.worldbank.org/ext/en/agriconnect",
+    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://www.worldbank.org/ext/en/agriconnect. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Banque mondiale Niger",
+    "sourceUrl": "https://www.worldbank.org/ext/en/agriconnect",
+    "sourceHome": "https://www.worldbank.org",
+    "category": "Développement",
+    "publishedAt": "2026-12-30T01:31:32.898Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Développement"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-57286f995c45",
+    "title": "https://www.worldbank.org/ext/en/energizingafrica",
+    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://www.worldbank.org/ext/en/energizingafrica. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Banque mondiale Niger",
+    "sourceUrl": "https://www.worldbank.org/ext/en/energizingafrica",
+    "sourceHome": "https://www.worldbank.org",
+    "category": "Développement",
+    "publishedAt": "2026-12-30T01:31:32.898Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Développement"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-d7fd5a11fe3e",
+    "title": "https://www.worldbank.org/ext/en/gender",
+    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://www.worldbank.org/ext/en/gender. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Banque mondiale Niger",
+    "sourceUrl": "https://www.worldbank.org/ext/en/gender",
+    "sourceHome": "https://www.worldbank.org",
+    "category": "Développement",
+    "publishedAt": "2026-12-30T01:31:32.898Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Développement"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-be7facd7300e",
+    "title": "Internal audit and investigations",
+    "summary": "Cette information a été repérée depuis PAM Niger. Elle concerne : Internal audit and investigations. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "PAM Niger",
+    "sourceUrl": "https://www.wfp.org/internal-audit-investigations",
+    "sourceHome": "https://www.wfp.org/countries/niger",
+    "category": "Sécurité alimentaire",
+    "publishedAt": "2026-12-30T01:31:32.898Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.wfp.org/sites/default/files/styles/open_graph_image/public/images/WF1646407_780_3049.jpg?itok=FzkSPE6G",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Sécurité alimentaire"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-08c0d9fa383c",
+    "title": "Performance management and accountability",
+    "summary": "Cette information a été repérée depuis PAM Niger. Elle concerne : Performance management and accountability. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "PAM Niger",
+    "sourceUrl": "https://www.wfp.org/performance-management-accountability",
+    "sourceHome": "https://www.wfp.org/countries/niger",
+    "category": "Sécurité alimentaire",
+    "publishedAt": "2026-12-30T01:31:32.898Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.wfp.org/sites/default/files/styles/open_graph_image/public/images/WFP-performance-management-accountability.jpg?itok=DvUJm5d-",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Sécurité alimentaire"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
     "id": "news-ee172fefacf4",
     "title": "Niger : Mécanisme de Réponse Rapide (RRM) - Aperçu novembre 2026",
     "summary": "Cette information a été repérée depuis ReliefWeb Niger. Elle concerne : Niger : Mécanisme de Réponse Rapide (RRM) - Aperçu novembre 2026. Consultez la source originale pour lire le contenu complet.",
@@ -5014,146 +5614,6 @@
       "Niger",
       "Niger",
       "Données"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-f610f0f9f00f",
-    "title": "https://delivery-p136806-e1377844.adobeaemcloud.com/adobe/assets/urn:aaid:aem:52d2acec-389f-4673-a40d-94ed025efbb1/as/Partnerships%20homepage.jpg",
-    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://delivery-p136806-e1377844.adobeaemcloud.com/adobe/assets/urn:aaid:aem:52d2acec-389f-4673-a40d-94ed025efbb1/as/Partnerships%20homepage.jpg. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Banque mondiale Niger",
-    "sourceUrl": "https://delivery-p136806-e1377844.adobeaemcloud.com/adobe/assets/urn:aaid:aem:52d2acec-389f-4673-a40d-94ed025efbb1/as/Partnerships%20homepage.jpg",
-    "sourceHome": "https://www.worldbank.org",
-    "category": "Développement",
-    "publishedAt": "2026-12-30T01:31:32.898Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Développement"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-9956da3dc4f5",
-    "title": "https://www.worldbank.org/ext/en/jobs",
-    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://www.worldbank.org/ext/en/jobs. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Banque mondiale Niger",
-    "sourceUrl": "https://www.worldbank.org/ext/en/jobs",
-    "sourceHome": "https://www.worldbank.org",
-    "category": "Développement",
-    "publishedAt": "2026-12-30T01:31:32.898Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://www.worldbank.org/ext/en/media_131cf3486463f793995c3e8fd5901583f4d281270.avif?width=1200&format=pjpg&optimize=medium",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Développement"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-235677c85bf5",
-    "title": "https://www.worldbank.org/ext/en/agriconnect",
-    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://www.worldbank.org/ext/en/agriconnect. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Banque mondiale Niger",
-    "sourceUrl": "https://www.worldbank.org/ext/en/agriconnect",
-    "sourceHome": "https://www.worldbank.org",
-    "category": "Développement",
-    "publishedAt": "2026-12-30T01:31:32.898Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Développement"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-57286f995c45",
-    "title": "https://www.worldbank.org/ext/en/energizingafrica",
-    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://www.worldbank.org/ext/en/energizingafrica. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Banque mondiale Niger",
-    "sourceUrl": "https://www.worldbank.org/ext/en/energizingafrica",
-    "sourceHome": "https://www.worldbank.org",
-    "category": "Développement",
-    "publishedAt": "2026-12-30T01:31:32.898Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Développement"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-d7fd5a11fe3e",
-    "title": "https://www.worldbank.org/ext/en/gender",
-    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://www.worldbank.org/ext/en/gender. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Banque mondiale Niger",
-    "sourceUrl": "https://www.worldbank.org/ext/en/gender",
-    "sourceHome": "https://www.worldbank.org",
-    "category": "Développement",
-    "publishedAt": "2026-12-30T01:31:32.898Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Développement"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-be7facd7300e",
-    "title": "Internal audit and investigations",
-    "summary": "Cette information a été repérée depuis PAM Niger. Elle concerne : Internal audit and investigations. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "PAM Niger",
-    "sourceUrl": "https://www.wfp.org/internal-audit-investigations",
-    "sourceHome": "https://www.wfp.org/countries/niger",
-    "category": "Sécurité alimentaire",
-    "publishedAt": "2026-12-30T01:31:32.898Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://www.wfp.org/sites/default/files/styles/open_graph_image/public/images/WF1646407_780_3049.jpg?itok=FzkSPE6G",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Sécurité alimentaire"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-08c0d9fa383c",
-    "title": "Performance management and accountability",
-    "summary": "Cette information a été repérée depuis PAM Niger. Elle concerne : Performance management and accountability. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "PAM Niger",
-    "sourceUrl": "https://www.wfp.org/performance-management-accountability",
-    "sourceHome": "https://www.wfp.org/countries/niger",
-    "category": "Sécurité alimentaire",
-    "publishedAt": "2026-12-30T01:31:32.898Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://www.wfp.org/sites/default/files/styles/open_graph_image/public/images/WFP-performance-management-accountability.jpg?itok=DvUJm5d-",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Sécurité alimentaire"
     ],
     "region": "Niger",
     "importance": 2,
@@ -5388,7 +5848,7 @@
     "sourceHome": "https://www.anp.ne",
     "category": "Actualités",
     "publishedAt": "2026-12-29T20:29:36.328Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://anp.ne/wp-content/plugins/epic-news-element/assets/img/jeg-empty.png",
     "tags": [
       "Niger",
@@ -5408,8 +5868,8 @@
     "sourceHome": "https://www.actuniger.com",
     "category": "Actualités",
     "publishedAt": "2026-12-29T20:29:36.328Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://actuniger.com/cache/thumbs/31551ab3c49a4e78a7b014ba5da9b3bd.jpg",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.actuniger.com/cache/thumbs/31551ab3c49a4e78a7b014ba5da9b3bd.jpg",
     "tags": [
       "Niger",
       "Niger",
@@ -5428,7 +5888,7 @@
     "sourceHome": "https://www.fao.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-29T20:29:36.328Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.fao.org/media/images/homepagelibraries/other/fao-response-to-global-food-security.jpg?sfvrsn=fe86b035_13",
     "tags": [
       "Niger",
@@ -5448,7 +5908,7 @@
     "sourceHome": "https://www.wfp.org/countries/niger",
     "category": "Sécurité alimentaire",
     "publishedAt": "2026-12-29T20:29:36.328Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.wfp.org/sites/default/files/styles/open_graph_image/public/2026-11/WFP-Humanitarian-support-and-services.jpg?itok=yGXPPfPQ",
     "tags": [
       "Niger",
@@ -5468,7 +5928,7 @@
     "sourceHome": "https://www.wfp.org/countries/niger",
     "category": "Sécurité alimentaire",
     "publishedAt": "2026-12-29T20:29:36.328Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.wfp.org/sites/default/files/styles/open_graph_image/public/2026-11/WFP-country-capacity-strengthening.jpg?itok=JbCojpny",
     "tags": [
       "Niger",
@@ -5488,7 +5948,7 @@
     "sourceHome": "https://www.wfp.org/countries/niger",
     "category": "Sécurité alimentaire",
     "publishedAt": "2026-12-29T20:29:36.328Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.wfp.org/sites/default/files/styles/open_graph_image/public/images/WF1757838_DSC00561.jpg?itok=74zOTLAI",
     "tags": [
       "Niger",
@@ -5508,7 +5968,7 @@
     "sourceHome": "https://www.wfp.org/countries/niger",
     "category": "Sécurité alimentaire",
     "publishedAt": "2026-12-29T20:29:36.328Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -5528,7 +5988,7 @@
     "sourceHome": "https://niger.iom.int",
     "category": "Migration",
     "publishedAt": "2026-12-29T20:29:36.328Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://niger.iom.int/sites/g/files/tmzbdl1221/files/styles/social_media/public/banner/2026-12/e-thumbnail-statements-and-press-notes-4.png?h=7ca93b4a&itok=RF1xRg76",
     "tags": [
       "Niger",
@@ -5548,7 +6008,7 @@
     "sourceHome": "https://niger.iom.int",
     "category": "Migration",
     "publishedAt": "2026-12-29T20:29:36.328Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -5568,7 +6028,7 @@
     "sourceHome": "https://niger.iom.int",
     "category": "Migration",
     "publishedAt": "2026-12-29T20:29:36.328Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.iom.int/sites/g/files/tmzbdl2616/files/styles/social_media/public/banner/com09063.jpg?h=6267228b&itok=tdExRVkC",
     "tags": [
       "Niger",
@@ -5588,7 +6048,7 @@
     "sourceHome": "https://niger.iom.int",
     "category": "Météo",
     "publishedAt": "2026-12-29T20:29:36.328Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.iom.int/sites/g/files/tmzbdl2616/files/styles/social_media/public/banner/climate-action-banner-16x9.png?h=76b797d8&itok=V5EpjhPi",
     "tags": [
       "Niger",
@@ -5608,7 +6068,7 @@
     "sourceHome": "https://niger.iom.int",
     "category": "Migration",
     "publishedAt": "2026-12-29T20:29:36.328Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -5848,7 +6308,7 @@
     "sourceHome": "https://www.presidence.ne",
     "category": "Gouvernement",
     "publishedAt": "2026-12-29T12:37:53.545Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -5868,7 +6328,7 @@
     "sourceHome": "https://www.presidence.ne",
     "category": "Gouvernement",
     "publishedAt": "2026-12-29T12:37:53.545Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -5888,7 +6348,7 @@
     "sourceHome": "https://www.hydraulique.gouv.ne",
     "category": "Hydraulique",
     "publishedAt": "2026-12-29T12:37:53.545Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -5908,7 +6368,7 @@
     "sourceHome": "https://www.hydraulique.gouv.ne",
     "category": "Hydraulique",
     "publishedAt": "2026-12-29T12:37:53.545Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -5928,7 +6388,7 @@
     "sourceHome": "https://www.hydraulique.gouv.ne",
     "category": "Météo",
     "publishedAt": "2026-12-29T12:37:53.545Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -5948,7 +6408,7 @@
     "sourceHome": "https://www.hydraulique.gouv.ne",
     "category": "Hydraulique",
     "publishedAt": "2026-12-29T12:37:53.545Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -5968,7 +6428,7 @@
     "sourceHome": "https://www.hydraulique.gouv.ne",
     "category": "Hydraulique",
     "publishedAt": "2026-12-29T12:37:53.545Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -5976,6 +6436,26 @@
       "Hydraulique"
     ],
     "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-b0535deb0baa",
+    "title": "Zinder 47éme édition du Sabre National 2026: Les exposants de plusieurs régions valorisent les produits locaux à la foire.",
+    "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : Zinder 47éme édition du Sabre National 2026: Les exposants de plusieurs régions valorisent les produits locaux à la foire.. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Agence Nigérienne de Presse",
+    "sourceUrl": "https://anp.ne/zinder-47eme-edition-du-sabre-national-2026-les-exposants-de-plusieurs-regions-valorisent-les-produits-locaux-a-la-foire/",
+    "sourceHome": "https://www.anp.ne",
+    "category": "Actualités",
+    "publishedAt": "2026-12-29T12:37:53.545Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://anp.ne/wp-content/uploads/2026/12/397159-1-120x86.jpg",
+    "tags": [
+      "Niger",
+      "Zinder",
+      "Actualités"
+    ],
+    "region": "Zinder",
     "importance": 2,
     "isSample": false
   },
@@ -5988,8 +6468,8 @@
     "sourceHome": "https://www.actuniger.com",
     "category": "Actualités",
     "publishedAt": "2026-12-29T12:37:53.545Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://actuniger.com/cache/thumbs/4d99949f58bf233750a9aeb8e3fede81.jpg",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://www.actuniger.com/cache/thumbs/1aece74bf75eda907ec5ca19f736b94f.jpg",
     "tags": [
       "Niger",
       "Niger",
@@ -6320,26 +6800,6 @@
     "isSample": false
   },
   {
-    "id": "news-b0535deb0baa",
-    "title": "Zinder 47éme édition du Sabre National 2026: Les exposants de plusieurs régions valorisent les produits locaux à la foire.",
-    "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : Zinder 47éme édition du Sabre National 2026: Les exposants de plusieurs régions valorisent les produits locaux à la foire.. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Agence Nigérienne de Presse",
-    "sourceUrl": "https://anp.ne/zinder-47eme-edition-du-sabre-national-2026-les-exposants-de-plusieurs-regions-valorisent-les-produits-locaux-a-la-foire/",
-    "sourceHome": "https://www.anp.ne",
-    "category": "Actualités",
-    "publishedAt": "2026-12-29T12:37:53.545Z",
-    "collectedAt": "2026-12-29T12:37:53.545Z",
-    "imageUrl": "https://anp.ne/wp-content/uploads/2026/12/397159-1-120x86.jpg",
-    "tags": [
-      "Niger",
-      "Zinder",
-      "Actualités"
-    ],
-    "region": "Zinder",
-    "importance": 2,
-    "isSample": false
-  },
-  {
     "id": "news-e0a11b3875c4",
     "title": "Prière collective pour la paix et la cohésion sociale au Niger : A Dosso, le gouverneur encourage les moments de communion spirituelle pour accompagner les efforts de sauvegarde de la paix",
     "summary": "Cette information a été repérée depuis Le Sahel. Elle concerne : Prière collective pour la paix et la cohésion sociale au Niger : A Dosso, le gouverneur encourage les moments de communion spirituelle pour accompagner les efforts de sauvegarde de la paix. Consultez la source originale pour lire le contenu complet.",
@@ -6528,7 +6988,7 @@
     "sourceHome": "https://www.hydraulique.gouv.ne",
     "category": "Hydraulique",
     "publishedAt": "2026-12-29T04:01:42.800Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -6548,7 +7008,7 @@
     "sourceHome": "https://www.hydraulique.gouv.ne",
     "category": "Hydraulique",
     "publishedAt": "2026-12-29T04:01:42.800Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -6568,7 +7028,7 @@
     "sourceHome": "https://www.rtn.ne",
     "category": "Média public",
     "publishedAt": "2026-12-29T04:01:42.800Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://news.rtn.ne/wp-content/uploads/2025/05/image-1.png",
     "tags": [
       "Niger",
@@ -6588,7 +7048,7 @@
     "sourceHome": "https://www.rtn.ne",
     "category": "Sécurité",
     "publishedAt": "2026-12-29T04:01:42.800Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://news.rtn.ne/wp-content/uploads/2025/05/unnamed-1.jpg.webp",
     "tags": [
       "Niger",
@@ -6608,7 +7068,7 @@
     "sourceHome": "https://www.rtn.ne",
     "category": "Média public",
     "publishedAt": "2026-12-29T04:01:42.800Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://news.rtn.ne/wp-content/themes/javapaper/images/fav.jpg",
     "tags": [
       "Niger",
@@ -6628,7 +7088,7 @@
     "sourceHome": "https://www.rtn.ne",
     "category": "Média public",
     "publishedAt": "2026-12-29T04:01:42.800Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://news.rtn.ne/wp-content/uploads/2025/05/IMG_7171-scaled-2.jpg.webp",
     "tags": [
       "Niger",
@@ -6636,6 +7096,26 @@
       "Média public"
     ],
     "region": "Niamey",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-96027b24103b",
+    "title": "Non-governmental organizations",
+    "summary": "Cette information a été repérée depuis PAM Niger. Elle concerne : Non-governmental organizations. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "PAM Niger",
+    "sourceUrl": "https://www.wfp.org/non-governmental-organizations",
+    "sourceHome": "https://www.wfp.org/countries/niger",
+    "category": "Sécurité alimentaire",
+    "publishedAt": "2026-12-29T04:01:42.800Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Sécurité alimentaire"
+    ],
+    "region": "Niger",
     "importance": 2,
     "isSample": false
   },
@@ -6654,26 +7134,6 @@
       "Niger",
       "Niger",
       "Humanitaire"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-96027b24103b",
-    "title": "Non-governmental organizations",
-    "summary": "Cette information a été repérée depuis PAM Niger. Elle concerne : Non-governmental organizations. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "PAM Niger",
-    "sourceUrl": "https://www.wfp.org/non-governmental-organizations",
-    "sourceHome": "https://www.wfp.org/countries/niger",
-    "category": "Sécurité alimentaire",
-    "publishedAt": "2026-12-29T04:01:42.800Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Sécurité alimentaire"
     ],
     "region": "Niger",
     "importance": 2,
@@ -6888,7 +7348,7 @@
     "sourceHome": "https://www.hydraulique.gouv.ne",
     "category": "Hydraulique",
     "publishedAt": "2026-12-28T21:42:23.583Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -6908,7 +7368,7 @@
     "sourceHome": "https://www.hydraulique.gouv.ne",
     "category": "Hydraulique",
     "publishedAt": "2026-12-28T21:42:23.583Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -6928,7 +7388,7 @@
     "sourceHome": "https://www.hydraulique.gouv.ne",
     "category": "Hydraulique",
     "publishedAt": "2026-12-28T21:42:23.583Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -6936,6 +7396,106 @@
       "Hydraulique"
     ],
     "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-0a1c0a0cbd77",
+    "title": "Lancement à Agadez des activités du Projet d’aménagements hydro-agricoles avec des pratiques d’agriculture intelligentes et résilientes au changement climatique",
+    "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : Lancement à Agadez des activités du Projet d’aménagements hydro-agricoles avec des pratiques d’agriculture intelligentes et résilientes au changement climatique. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Agence Nigérienne de Presse",
+    "sourceUrl": "https://anp.ne/lancement-a-agadez-des-activites-du-projet-damenagements-hydro-agricoles-avec-des-pratiques-dagriculture-intelligentes-et-resilientes-au-changement-climatique/",
+    "sourceHome": "https://www.anp.ne",
+    "category": "Météo",
+    "publishedAt": "2026-12-28T21:42:23.583Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://anp.ne/wp-content/uploads/2026/12/90034896-b5e5-4535-965c-e46737903e9b-120x86.jpg",
+    "tags": [
+      "Niger",
+      "Agadez",
+      "Météo"
+    ],
+    "region": "Agadez",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-713d73462e1c",
+    "title": "Visite d’études d’élèves douaniers du Nigeria à la Direction Générale des Douanes : Partage d’expériences sur les mécanismes de contrôle aux frontières et la sécurisation des espaces frontaliers",
+    "summary": "Cette information a été repérée depuis Le Sahel. Elle concerne : Visite d’études d’élèves douaniers du Nigeria à la Direction Générale des Douanes : Partage d’expériences sur les mécanismes de contrôle aux frontières et la sécurisation des espaces frontaliers. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Le Sahel",
+    "sourceUrl": "https://www.lesahel.org/visite-detudes-deleves-douaniers-du-nigeria-a-la-direction-generale-des-douanes-partage-dexperiences-sur-les-mecanismes-de-controle-aux-frontieres-et-la-securisation/",
+    "sourceHome": "https://www.lesahel.org",
+    "category": "Actualités",
+    "publishedAt": "2026-12-28T21:42:23.583Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-890383149545",
+    "title": "Droits humains et transformations sociales au Niger : les défis culturels et religieux face aux droits de santé sexuelle et reproductive",
+    "summary": "Cette information a été repérée depuis Niger Inter. Elle concerne : Droits humains et transformations sociales au Niger : les défis culturels et religieux face aux droits de santé sexuelle et reproductive. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Niger Inter",
+    "sourceUrl": "https://nigerinter.com/2026/12/droits-humains-et-transformations-sociales-au-niger-les-defis-culturels-et-religieux-face-aux-droits-de-sante-sexuelle-et-reproductive/",
+    "sourceHome": "https://www.nigerinter.com",
+    "category": "Santé",
+    "publishedAt": "2026-12-28T21:42:23.583Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://nigerinter.com/wp-content/uploads/2026/12/IPAS-NIGER-1-360x240.jpg",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Santé"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-be33ef8cac56",
+    "title": "Pouvoir conjugal et autonomie des femmes face à la santé reproductive : Entre contrôle du conjoint, pression de la belle-famille et recours aux pratiques traditionnelles",
+    "summary": "Cette information a été repérée depuis Niger Inter. Elle concerne : Pouvoir conjugal et autonomie des femmes face à la santé reproductive : Entre contrôle du conjoint, pression de la belle-famille et recours aux pratiques traditionnelles. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Niger Inter",
+    "sourceUrl": "https://nigerinter.com/2026/12/pouvoir-conjugal-et-autonomie-des-femmes-face-a-la-sante-reproductive-entre-controle-du-conjoint-pression-de-la-belle-famille-et-recours-aux-pratiques-traditionnelles/",
+    "sourceHome": "https://www.nigerinter.com",
+    "category": "Santé",
+    "publishedAt": "2026-12-28T21:42:23.583Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://nigerinter.com/wp-content/uploads/2026/12/IPAS-NIGER-750x500.jpg",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Santé"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-1a8438e0c98e",
+    "title": "Niamey, nouvelle passerelle entre le Sahel et Téhéran…",
+    "summary": "Cette information a été repérée depuis Tamtaminfo. Elle concerne : Niamey, nouvelle passerelle entre le Sahel et Téhéran…. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Tamtaminfo",
+    "sourceUrl": "https://tamtaminfo.com/niamey-nouvelle-passerelle-entre-le-sahel-et-teheran/",
+    "sourceHome": "https://www.tamtaminfo.com",
+    "category": "Actualités",
+    "publishedAt": "2026-12-28T21:42:23.583Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://tamtaminfo.com/wp-content/uploads/2026/12/FB_IMG_1797352505840.jpg",
+    "tags": [
+      "Niger",
+      "Niamey",
+      "Actualités"
+    ],
+    "region": "Niamey",
     "importance": 2,
     "isSample": false
   },
@@ -6956,106 +7516,6 @@
       "Économie"
     ],
     "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-0a1c0a0cbd77",
-    "title": "Lancement à Agadez des activités du Projet d’aménagements hydro-agricoles avec des pratiques d’agriculture intelligentes et résilientes au changement climatique",
-    "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : Lancement à Agadez des activités du Projet d’aménagements hydro-agricoles avec des pratiques d’agriculture intelligentes et résilientes au changement climatique. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Agence Nigérienne de Presse",
-    "sourceUrl": "https://anp.ne/lancement-a-agadez-des-activites-du-projet-damenagements-hydro-agricoles-avec-des-pratiques-dagriculture-intelligentes-et-resilientes-au-changement-climatique/",
-    "sourceHome": "https://www.anp.ne",
-    "category": "Météo",
-    "publishedAt": "2026-12-28T21:42:23.583Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://anp.ne/wp-content/uploads/2026/12/90034896-b5e5-4535-965c-e46737903e9b-120x86.jpg",
-    "tags": [
-      "Niger",
-      "Agadez",
-      "Météo"
-    ],
-    "region": "Agadez",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-713d73462e1c",
-    "title": "Visite d’études d’élèves douaniers du Nigeria à la Direction Générale des Douanes : Partage d’expériences sur les mécanismes de contrôle aux frontières et la sécurisation des espaces frontaliers",
-    "summary": "Cette information a été repérée depuis Le Sahel. Elle concerne : Visite d’études d’élèves douaniers du Nigeria à la Direction Générale des Douanes : Partage d’expériences sur les mécanismes de contrôle aux frontières et la sécurisation des espaces frontaliers. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Le Sahel",
-    "sourceUrl": "https://www.lesahel.org/visite-detudes-deleves-douaniers-du-nigeria-a-la-direction-generale-des-douanes-partage-dexperiences-sur-les-mecanismes-de-controle-aux-frontieres-et-la-securisation/",
-    "sourceHome": "https://www.lesahel.org",
-    "category": "Actualités",
-    "publishedAt": "2026-12-28T21:42:23.583Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-890383149545",
-    "title": "Droits humains et transformations sociales au Niger : les défis culturels et religieux face aux droits de santé sexuelle et reproductive",
-    "summary": "Cette information a été repérée depuis Niger Inter. Elle concerne : Droits humains et transformations sociales au Niger : les défis culturels et religieux face aux droits de santé sexuelle et reproductive. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Niger Inter",
-    "sourceUrl": "https://nigerinter.com/2026/12/droits-humains-et-transformations-sociales-au-niger-les-defis-culturels-et-religieux-face-aux-droits-de-sante-sexuelle-et-reproductive/",
-    "sourceHome": "https://www.nigerinter.com",
-    "category": "Santé",
-    "publishedAt": "2026-12-28T21:42:23.583Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://nigerinter.com/wp-content/uploads/2026/12/IPAS-NIGER-1-360x240.jpg",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Santé"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-be33ef8cac56",
-    "title": "Pouvoir conjugal et autonomie des femmes face à la santé reproductive : Entre contrôle du conjoint, pression de la belle-famille et recours aux pratiques traditionnelles",
-    "summary": "Cette information a été repérée depuis Niger Inter. Elle concerne : Pouvoir conjugal et autonomie des femmes face à la santé reproductive : Entre contrôle du conjoint, pression de la belle-famille et recours aux pratiques traditionnelles. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Niger Inter",
-    "sourceUrl": "https://nigerinter.com/2026/12/pouvoir-conjugal-et-autonomie-des-femmes-face-a-la-sante-reproductive-entre-controle-du-conjoint-pression-de-la-belle-famille-et-recours-aux-pratiques-traditionnelles/",
-    "sourceHome": "https://www.nigerinter.com",
-    "category": "Santé",
-    "publishedAt": "2026-12-28T21:42:23.583Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://nigerinter.com/wp-content/uploads/2026/12/IPAS-NIGER-750x500.jpg",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Santé"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-1a8438e0c98e",
-    "title": "Niamey, nouvelle passerelle entre le Sahel et Téhéran…",
-    "summary": "Cette information a été repérée depuis Tamtaminfo. Elle concerne : Niamey, nouvelle passerelle entre le Sahel et Téhéran…. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Tamtaminfo",
-    "sourceUrl": "https://tamtaminfo.com/niamey-nouvelle-passerelle-entre-le-sahel-et-teheran/",
-    "sourceHome": "https://www.tamtaminfo.com",
-    "category": "Actualités",
-    "publishedAt": "2026-12-28T21:42:23.583Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://tamtaminfo.com/wp-content/uploads/2026/12/FB_IMG_1797352505840.jpg",
-    "tags": [
-      "Niger",
-      "Niamey",
-      "Actualités"
-    ],
-    "region": "Niamey",
     "importance": 2,
     "isSample": false
   },
@@ -7828,7 +8288,7 @@
     "sourceHome": "https://www.stat-niger.org",
     "category": "Économie",
     "publishedAt": "2026-12-28T03:08:30.650Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -8028,7 +8488,7 @@
     "sourceHome": "https://www.reca-niger.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-27T23:17:37.702Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -8048,7 +8508,7 @@
     "sourceHome": "https://www.reca-niger.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-27T23:17:37.702Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -8068,12 +8528,32 @@
     "sourceHome": "https://www.reca-niger.org",
     "category": "Météo",
     "publishedAt": "2026-12-27T23:17:37.702Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
       "Niger",
       "Météo"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-02de18399b6d",
+    "title": "https://blogs.worldbank.org/en/voices/the-water-market-hiding-in-plain-sight",
+    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://blogs.worldbank.org/en/voices/the-water-market-hiding-in-plain-sight. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "Banque mondiale Niger",
+    "sourceUrl": "https://blogs.worldbank.org/en/voices/the-water-market-hiding-in-plain-sight",
+    "sourceHome": "https://www.worldbank.org",
+    "category": "Développement",
+    "publishedAt": "2026-12-27T23:17:37.702Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://s7d1.scene7.com/is/image/wbcollab/13937531128-6cf77aa9eb-4k?qlt=90&hei=630&wid=1200&fit=hfit",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Développement"
     ],
     "region": "Niger",
     "importance": 2,
@@ -8096,26 +8576,6 @@
       "Actualités"
     ],
     "region": "Maradi",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-02de18399b6d",
-    "title": "https://blogs.worldbank.org/en/voices/the-water-market-hiding-in-plain-sight",
-    "summary": "Cette information a été repérée depuis Banque mondiale Niger. Elle concerne : https://blogs.worldbank.org/en/voices/the-water-market-hiding-in-plain-sight. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Banque mondiale Niger",
-    "sourceUrl": "https://blogs.worldbank.org/en/voices/the-water-market-hiding-in-plain-sight",
-    "sourceHome": "https://www.worldbank.org",
-    "category": "Développement",
-    "publishedAt": "2026-12-27T23:17:37.702Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://s7d1.scene7.com/is/image/wbcollab/13937531128-6cf77aa9eb-4k?qlt=90&hei=630&wid=1200&fit=hfit",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Développement"
-    ],
-    "region": "Niger",
     "importance": 2,
     "isSample": false
   },
@@ -8348,7 +8808,7 @@
     "sourceHome": "https://www.studiokalangou.org",
     "category": "Actualités",
     "publishedAt": "2026-12-27T19:31:06.330Z",
-    "collectedAt": "2027-01-02T02:42:40.613Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -8668,7 +9128,7 @@
     "sourceHome": "https://www.rtn.ne",
     "category": "Média public",
     "publishedAt": "2026-12-27T14:49:28.442Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://news.rtn.ne/wp-content/uploads/2026/05/MAE-e1778340832509.jpg",
     "tags": [
       "Niger",
@@ -8688,7 +9148,7 @@
     "sourceHome": "https://www.rtn.ne",
     "category": "Média public",
     "publishedAt": "2026-12-27T14:49:28.442Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://news.rtn.ne/wp-content/uploads/2025/04/image-15.png",
     "tags": [
       "Niger",
@@ -8708,7 +9168,7 @@
     "sourceHome": "https://www.rtn.ne",
     "category": "Sécurité",
     "publishedAt": "2026-12-27T14:49:28.442Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://news.rtn.ne/wp-content/uploads/2025/04/image-5.png",
     "tags": [
       "Niger",
@@ -8728,7 +9188,7 @@
     "sourceHome": "https://www.airinfoagadez.com",
     "category": "Actualités régionales",
     "publishedAt": "2026-12-27T14:49:28.442Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://airinfoagadez.com/wp-content/uploads/2026/12/file_00000000810492109f2441054bf24041-1-80x60.png",
     "tags": [
       "Niger",
@@ -8748,7 +9208,7 @@
     "sourceHome": "https://allafrica.com/niger",
     "category": "Actualités internationales",
     "publishedAt": "2026-12-27T14:49:28.442Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://cdn.allafrica.com/download/pic/main/main/csiid/00270434:49b2614e2075601fd6d96b9e0a2c3327:arc614x376:w915:us1.jpg",
     "tags": [
       "Niger",
@@ -9548,7 +10008,7 @@
     "sourceHome": "https://www.reca-niger.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-26T21:55:12.396Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.reca-niger.org/local/cache-vignettes/L55xH70/arton351-591ac.jpg?1790251943",
     "tags": [
       "Niger",
@@ -9768,7 +10228,7 @@
     "sourceHome": "https://www.reca-niger.org",
     "category": "Météo",
     "publishedAt": "2026-12-26T18:10:33.366Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -9788,7 +10248,7 @@
     "sourceHome": "https://www.reca-niger.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-26T18:10:33.366Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.reca-niger.org/local/cache-vignettes/L92xH55/arton2048-eb83c.png?1790251943",
     "tags": [
       "Niger",
@@ -9808,7 +10268,7 @@
     "sourceHome": "https://www.reca-niger.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-26T18:10:33.366Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.reca-niger.org/local/cache-vignettes/L92xH50/arton2047-7e1e5.png?1790251943",
     "tags": [
       "Niger",
@@ -9828,7 +10288,7 @@
     "sourceHome": "https://www.reca-niger.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-26T18:10:33.366Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.reca-niger.org/local/cache-vignettes/L92xH58/arton1495-d1a1c.png?1790251943",
     "tags": [
       "Niger",
@@ -9848,7 +10308,7 @@
     "sourceHome": "https://www.reca-niger.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-26T18:10:33.366Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.reca-niger.org/local/cache-vignettes/L92xH60/arton2013-c6d90.png?1790251943",
     "tags": [
       "Niger",
@@ -9868,7 +10328,7 @@
     "sourceHome": "https://www.reca-niger.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-26T18:10:33.366Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.reca-niger.org/local/cache-vignettes/L93xH62/arton1337-02a8d.jpg?1790251943",
     "tags": [
       "Niger",
@@ -9888,7 +10348,7 @@
     "sourceHome": "https://www.studiokalangou.org",
     "category": "Actualités",
     "publishedAt": "2026-12-26T18:10:33.366Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.studiokalangou.org/wp-content/uploads/2026/12/AES-TIANI.jpg",
     "tags": [
       "Niger",
@@ -9908,12 +10368,32 @@
     "sourceHome": "https://www.airinfoagadez.com",
     "category": "Actualités régionales",
     "publishedAt": "2026-12-26T18:10:33.366Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://airinfoagadez.com/wp-content/uploads/2026/12/file_00000000867091f4a57136c49ef0170c-80x60.png",
     "tags": [
       "Niger",
       "Niger",
       "Actualités régionales"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
+    "id": "news-41f527d1ee7d",
+    "title": "Democratic Republic of the Congo",
+    "summary": "Cette information a été repérée depuis PAM Niger. Elle concerne : Democratic Republic of the Congo. Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "PAM Niger",
+    "sourceUrl": "https://www.wfp.org/emergencies/drc-emergency",
+    "sourceHome": "https://www.wfp.org/countries/niger",
+    "category": "Sécurité alimentaire",
+    "publishedAt": "2026-12-26T18:10:33.366Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Sécurité alimentaire"
     ],
     "region": "Niger",
     "importance": 2,
@@ -9934,26 +10414,6 @@
       "Niger",
       "Niger",
       "Humanitaire"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-41f527d1ee7d",
-    "title": "Democratic Republic of the Congo",
-    "summary": "Cette information a été repérée depuis PAM Niger. Elle concerne : Democratic Republic of the Congo. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "PAM Niger",
-    "sourceUrl": "https://www.wfp.org/emergencies/drc-emergency",
-    "sourceHome": "https://www.wfp.org/countries/niger",
-    "category": "Sécurité alimentaire",
-    "publishedAt": "2026-12-26T18:10:33.366Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Sécurité alimentaire"
     ],
     "region": "Niger",
     "importance": 2,
@@ -10248,7 +10708,7 @@
     "sourceHome": "https://www.tamtaminfo.com",
     "category": "Actualités",
     "publishedAt": "2026-12-26T13:13:00.848Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -10268,7 +10728,7 @@
     "sourceHome": "https://www.wfp.org/countries/niger",
     "category": "Sécurité alimentaire",
     "publishedAt": "2026-12-26T13:13:00.848Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -10288,7 +10748,7 @@
     "sourceHome": "https://niger.iom.int",
     "category": "Migration",
     "publishedAt": "2026-12-26T13:13:00.848Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -10728,7 +11188,7 @@
     "sourceHome": "https://www.rtn.ne",
     "category": "Média public",
     "publishedAt": "2026-12-26T06:09:05.991Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://news.rtn.ne/wp-content/uploads/2026/12/onep-97127.jpeg",
     "tags": [
       "Niger",
@@ -10928,7 +11388,7 @@
     "sourceHome": "https://www.tamtaminfo.com",
     "category": "Diaspora",
     "publishedAt": "2026-12-26T00:12:34.907Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://tamtaminfo.com/wp-content/uploads/2026/12/FB_IMG_1797018138258.jpg",
     "tags": [
       "Niger",
@@ -10948,7 +11408,7 @@
     "sourceHome": "https://www.tamtaminfo.com",
     "category": "Actualités",
     "publishedAt": "2026-12-26T00:12:34.907Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -11188,7 +11648,7 @@
     "sourceHome": "https://www.studiokalangou.org",
     "category": "Actualités",
     "publishedAt": "2026-12-25T20:13:12.926Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.studiokalangou.org/wp-content/uploads/2026/12/AES-TIANI.jpg",
     "tags": [
       "Niger",
@@ -11408,7 +11868,7 @@
     "sourceHome": "https://www.rtn.ne",
     "category": "Média public",
     "publishedAt": "2026-12-25T14:37:32.499Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.rtn.ne/application/assets/rtn-android-google-play-20261122.png",
     "tags": [
       "Niger",
@@ -11428,7 +11888,7 @@
     "sourceHome": "https://www.rtn.ne",
     "category": "Média public",
     "publishedAt": "2026-12-25T14:37:32.499Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -12548,7 +13008,7 @@
     "sourceHome": "https://www.fao.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-24T14:25:04.569Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.fao.org/media/images/homepagelibraries/publications/statistics-cp.jpg?sfvrsn=7ac02664_1",
     "tags": [
       "Niger",
@@ -13228,7 +13688,7 @@
     "sourceHome": "https://www.wfp.org/countries/niger",
     "category": "Sécurité alimentaire",
     "publishedAt": "2026-12-24T00:25:29.959Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.wfp.org/sites/default/files/styles/open_graph_image/public/2026-11/WFP-emergency-preparedness-and-response.jpg?itok=gIUL6GjA",
     "tags": [
       "Niger",
@@ -13588,7 +14048,7 @@
     "sourceHome": "https://www.finances.gouv.ne",
     "category": "Économie",
     "publishedAt": "2026-12-23T20:06:33.625Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.finances.gouv.ne/images/cns-2026/cns-2026-1-allocution-ministre.jpg",
     "tags": [
       "Niger",
@@ -13608,7 +14068,7 @@
     "sourceHome": "https://www.finances.gouv.ne",
     "category": "Économie",
     "publishedAt": "2026-12-23T20:06:33.625Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.finances.gouv.ne/images/Moumouni-Boubacar-Saidou-2024.png",
     "tags": [
       "Niger",
@@ -13628,7 +14088,7 @@
     "sourceHome": "https://www.finances.gouv.ne",
     "category": "Économie",
     "publishedAt": "2026-12-23T20:06:33.625Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -13648,7 +14108,7 @@
     "sourceHome": "https://www.finances.gouv.ne",
     "category": "Économie",
     "publishedAt": "2026-12-23T20:06:33.625Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -13668,7 +14128,7 @@
     "sourceHome": "https://www.finances.gouv.ne",
     "category": "Économie",
     "publishedAt": "2026-12-23T20:06:33.625Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -13688,7 +14148,7 @@
     "sourceHome": "https://www.airinfoagadez.com",
     "category": "Actualités régionales",
     "publishedAt": "2026-12-23T20:06:33.625Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://airinfoagadez.com/wp-content/uploads/2026/04/anama-pub-4-768x287.jpeg",
     "tags": [
       "Niger",
@@ -13708,7 +14168,7 @@
     "sourceHome": "https://www.airinfoagadez.com",
     "category": "Actualités régionales",
     "publishedAt": "2026-12-23T20:06:33.625Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://airinfoagadez.com/wp-content/uploads/2026/12/file_00000000f1dc91f4bf2ef079844acae1-80x60.png",
     "tags": [
       "Niger",
@@ -13728,7 +14188,7 @@
     "sourceHome": "https://www.unicef.org/niger",
     "category": "Enfance et santé",
     "publishedAt": "2026-12-23T20:06:33.625Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.unicef.org/niger/sites/unicef.org.niger/files/styles/standard_banner/public/_DSF7946_2.jpg.webp?itok=qmqGYFGK",
     "tags": [
       "Niger",
@@ -13748,7 +14208,7 @@
     "sourceHome": "https://www.unicef.org/niger",
     "category": "Enfance et santé",
     "publishedAt": "2026-12-23T20:06:33.625Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.unicef.org/niger/sites/unicef.org.niger/files/styles/large/public/063A5481.webp?itok=chXPUHvR",
     "tags": [
       "Niger",
@@ -13768,7 +14228,7 @@
     "sourceHome": "https://www.unicef.org/niger",
     "category": "Enfance et santé",
     "publishedAt": "2026-12-23T20:06:33.625Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.unicef.org/niger/sites/unicef.org.niger/files/styles/large/public/OOOO.webp?itok=n31pSo1d",
     "tags": [
       "Niger",
@@ -13788,7 +14248,7 @@
     "sourceHome": "https://www.unicef.org/niger",
     "category": "Enfance et santé",
     "publishedAt": "2026-12-23T20:06:33.625Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.unicef.org/niger/sites/unicef.org.niger/files/styles/large/public/c10e2803-f38b-4880-bbfb-f3d3b2356d3b.webp?itok=Jvcw6J89",
     "tags": [
       "Niger",
@@ -13808,7 +14268,7 @@
     "sourceHome": "https://www.unicef.org/niger",
     "category": "Enfance et santé",
     "publishedAt": "2026-12-23T20:06:33.625Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.unicef.org/niger/sites/unicef.org.niger/files/styles/large/public/ILLUS_UNICEF_2_3.webp?itok=6zCf19G5",
     "tags": [
       "Niger",
@@ -13828,7 +14288,7 @@
     "sourceHome": "https://www.unicef.org/niger",
     "category": "Enfance et santé",
     "publishedAt": "2026-12-23T20:06:33.625Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.unicef.org/niger/sites/unicef.org.niger/files/styles/large/public/ZINDER%20PAPA_0.jpg.webp?itok=xcDA6z_r",
     "tags": [
       "Niger",
@@ -13848,7 +14308,7 @@
     "sourceHome": "https://www.unicef.org/niger",
     "category": "Enfance et santé",
     "publishedAt": "2026-12-23T20:06:33.625Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.unicef.org/niger/sites/unicef.org.niger/files/styles/standard_banner/public/_DSF7946_2.jpg.webp?itok=qmqGYFGK",
     "tags": [
       "Niger",
@@ -13868,7 +14328,7 @@
     "sourceHome": "https://www.unicef.org/niger",
     "category": "Enfance et santé",
     "publishedAt": "2026-12-23T20:06:33.625Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.unicef.org/niger/sites/unicef.org.niger/files/styles/standard_banner/public/_DSF7946_2.jpg.webp?itok=qmqGYFGK",
     "tags": [
       "Niger",
@@ -13888,7 +14348,7 @@
     "sourceHome": "https://niger.iom.int",
     "category": "Migration",
     "publishedAt": "2026-12-23T20:06:33.625Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://niger.iom.int/sites/g/files/tmzbdl1221/files/styles/social_media/public/press_release/media/2026-10/dsc00606-ok.jpg?h=4efc6d43&itok=pJAhFCE6",
     "tags": [
       "Niger",
@@ -14188,7 +14648,7 @@
     "sourceHome": "https://www.finances.gouv.ne",
     "category": "Économie",
     "publishedAt": "2026-12-23T14:24:25.200Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -14208,7 +14668,7 @@
     "sourceHome": "https://www.finances.gouv.ne",
     "category": "Économie",
     "publishedAt": "2026-12-23T14:24:25.200Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -14228,7 +14688,7 @@
     "sourceHome": "https://www.finances.gouv.ne",
     "category": "Économie",
     "publishedAt": "2026-12-23T14:24:25.200Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -14248,7 +14708,7 @@
     "sourceHome": "https://www.finances.gouv.ne",
     "category": "Économie",
     "publishedAt": "2026-12-23T14:24:25.200Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -14268,7 +14728,7 @@
     "sourceHome": "https://www.finances.gouv.ne",
     "category": "Économie",
     "publishedAt": "2026-12-23T14:24:25.200Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -14288,7 +14748,7 @@
     "sourceHome": "https://www.tamtaminfo.com",
     "category": "Actualités",
     "publishedAt": "2026-12-23T14:24:25.200Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://tamtaminfo.com/wp-content/uploads/2026/12/33LKVFSA5ZHUPAINGOOBV5JJWQ.jpg",
     "tags": [
       "Niger",
@@ -14308,7 +14768,7 @@
     "sourceHome": "https://www.tamtaminfo.com",
     "category": "Actualités",
     "publishedAt": "2026-12-23T14:24:25.200Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://tamtaminfo.com/wp-content/uploads/2026/12/AESetUE.jpg",
     "tags": [
       "Niger",
@@ -14328,7 +14788,7 @@
     "sourceHome": "https://www.unicef.org/niger",
     "category": "Enfance et santé",
     "publishedAt": "2026-12-23T14:24:25.200Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.unicef.org/niger/sites/unicef.org.niger/files/styles/standard_banner/public/_DSF7946_2.jpg.webp?itok=qmqGYFGK",
     "tags": [
       "Niger",
@@ -14348,7 +14808,7 @@
     "sourceHome": "https://www.fao.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-23T14:24:25.200Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.fao.org/media/images/homepagelibraries/data/uf15dj7-00288495.jpg?sfvrsn=85414405_2",
     "tags": [
       "Niger",
@@ -14368,7 +14828,7 @@
     "sourceHome": "https://www.fao.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-23T14:24:25.200Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.fao.org/media/images/homepagelibraries/social-media/fb-23-dec.png?sfvrsn=1dbca113_6",
     "tags": [
       "Niger",
@@ -14388,7 +14848,7 @@
     "sourceHome": "https://www.fao.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-23T14:24:25.200Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.fao.org/media/images/homepagelibraries/data/x-23-dec.png?sfvrsn=c7a27fb6_7",
     "tags": [
       "Niger",
@@ -14408,7 +14868,7 @@
     "sourceHome": "https://www.fao.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-23T14:24:25.200Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.fao.org/media/images/homepagelibraries/social-media/ig-23-dec.png?sfvrsn=61b8ce78_6",
     "tags": [
       "Niger",
@@ -14428,7 +14888,7 @@
     "sourceHome": "https://allafrica.com/niger",
     "category": "Actualités internationales",
     "publishedAt": "2026-12-23T14:24:25.200Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://cdn.allafrica.com/download/pic/main/main/csiid/00691223:afe587f7d868d503500aaf222c63f207:arc614x376:w915:us1.jpg",
     "tags": [
       "Niger",
@@ -14448,7 +14908,7 @@
     "sourceHome": "https://allafrica.com/niger",
     "category": "Actualités internationales",
     "publishedAt": "2026-12-23T14:24:25.200Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://cdn.allafrica.com/download/pic/main/main/csiid/00660790:31c3b799d93fc32e89804bf0300237d4:arc614x376:w1200.jpg",
     "tags": [
       "Niger",
@@ -14468,7 +14928,7 @@
     "sourceHome": "https://allafrica.com/niger",
     "category": "Actualités internationales",
     "publishedAt": "2026-12-23T14:24:25.200Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -14488,7 +14948,7 @@
     "sourceHome": "https://allafrica.com/niger",
     "category": "Actualités internationales",
     "publishedAt": "2026-12-23T14:24:25.200Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://cdn.allafrica.com/download/pic/main/main/csiid/00530088:4ad4000aeea102afca43ab4c81465d73:arc614x376:w1200.jpg",
     "tags": [
       "Niger",
@@ -14920,6 +15380,26 @@
     "isSample": false
   },
   {
+    "id": "news-c62e74de33db",
+    "title": "Nigeria: Nigeria Closes Border Crossings As Niger Expels Mahamid Arabs(RFI)",
+    "summary": "Cette information a été repérée depuis AllAfrica Niger. Elle concerne : Nigeria: Nigeria Closes Border Crossings As Niger Expels Mahamid Arabs(RFI). Consultez la source originale pour lire le contenu complet.",
+    "sourceName": "AllAfrica Niger",
+    "sourceUrl": "https://allafrica.com/stories/202612230010.html",
+    "sourceHome": "https://allafrica.com/niger",
+    "category": "Actualités internationales",
+    "publishedAt": "2026-12-23T06:36:34.110Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
+    "imageUrl": "https://cdn.allafrica.com/download/pic/main/main/csiid/00580277:a522bd3bd6e646abe2b65582067338ea:arc614x376:w1200.jpg",
+    "tags": [
+      "Niger",
+      "Niger",
+      "Actualités internationales"
+    ],
+    "region": "Niger",
+    "importance": 2,
+    "isSample": false
+  },
+  {
     "id": "news-0dc962c32169",
     "title": "Niger: Suivi des urgences (ETT) - Période de collecte : du 25 au 28 novembre 2026",
     "summary": "Cette information a été repérée depuis ReliefWeb Niger. Elle concerne : Niger: Suivi des urgences (ETT) - Période de collecte : du 25 au 28 novembre 2026. Consultez la source originale pour lire le contenu complet.",
@@ -14954,26 +15434,6 @@
       "Niger",
       "Niger",
       "Humanitaire"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-c62e74de33db",
-    "title": "Nigeria: Nigeria Closes Border Crossings As Niger Expels Mahamid Arabs(RFI)",
-    "summary": "Cette information a été repérée depuis AllAfrica Niger. Elle concerne : Nigeria: Nigeria Closes Border Crossings As Niger Expels Mahamid Arabs(RFI). Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "AllAfrica Niger",
-    "sourceUrl": "https://allafrica.com/stories/202612230010.html",
-    "sourceHome": "https://allafrica.com/niger",
-    "category": "Actualités internationales",
-    "publishedAt": "2026-12-23T06:36:34.110Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://cdn.allafrica.com/download/pic/main/main/csiid/00580277:a522bd3bd6e646abe2b65582067338ea:arc614x376:w1200.jpg",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités internationales"
     ],
     "region": "Niger",
     "importance": 2,
@@ -15268,7 +15728,7 @@
     "sourceHome": "https://www.unicef.org/niger",
     "category": "Enfance et santé",
     "publishedAt": "2026-12-23T00:42:06.179Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.unicef.org/wca/sites/unicef.org.wca/files/styles/open_graph_image/public/UN0487642.JPG.jpeg?itok=qPGUQ7fP",
     "tags": [
       "Niger",
@@ -15648,7 +16108,7 @@
     "sourceHome": "https://www.tamtaminfo.com",
     "category": "Actualités",
     "publishedAt": "2026-12-22T20:29:45.640Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://tamtaminfo.com/wp-content/uploads/2026/12/FB_IMG_1796634765495.jpg",
     "tags": [
       "Niger",
@@ -15668,7 +16128,7 @@
     "sourceHome": "https://allafrica.com/niger",
     "category": "Actualités internationales",
     "publishedAt": "2026-12-22T20:29:45.640Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -16048,7 +16508,7 @@
     "sourceHome": "https://allafrica.com/niger",
     "category": "Actualités internationales",
     "publishedAt": "2026-12-22T14:20:41.339Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -16528,7 +16988,7 @@
     "sourceHome": "https://allafrica.com/niger",
     "category": "Actualités internationales",
     "publishedAt": "2026-12-22T06:13:59.077Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -16548,7 +17008,7 @@
     "sourceHome": "https://niger.iom.int",
     "category": "Migration",
     "publishedAt": "2026-12-22T06:13:59.077Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -17708,7 +18168,7 @@
     "sourceHome": "https://www.airinfoagadez.com",
     "category": "Éducation",
     "publishedAt": "2026-12-21T07:44:58.583Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://airinfoagadez.com/wp-content/uploads/2026/12/FB_IMG_1797832750628-80x60.jpg",
     "tags": [
       "Niger",
@@ -17728,7 +18188,7 @@
     "sourceHome": "https://www.fao.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-21T07:44:58.583Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.fao.org/interactive/food-loss-waste-challenge/assets/share.jpg",
     "tags": [
       "Niger",
@@ -17748,7 +18208,7 @@
     "sourceHome": "https://www.fao.org",
     "category": "Agriculture",
     "publishedAt": "2026-12-21T07:44:58.583Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.fao.org/media/images/homepagelibraries/interactive-stories/sofa-2026-copertina-campo-e-casetta-1920x1280_1.jpg?sfvrsn=7e341b05_2",
     "tags": [
       "Niger",
@@ -17948,7 +18408,7 @@
     "sourceHome": "https://www.airinfoagadez.com",
     "category": "Actualités régionales",
     "publishedAt": "2026-12-21T01:19:49.591Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://airinfoagadez.com/wp-content/uploads/2026/12/IMG-20261220-WA0187-80x60.jpg",
     "tags": [
       "Niger",
@@ -17968,7 +18428,7 @@
     "sourceHome": "https://www.airinfoagadez.com",
     "category": "Actualités régionales",
     "publishedAt": "2026-12-21T01:19:49.591Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://airinfoagadez.com/wp-content/uploads/2026/12/FB_IMG_1797805636463-80x60.jpg",
     "tags": [
       "Niger",
@@ -17988,7 +18448,7 @@
     "sourceHome": "https://www.airinfoagadez.com",
     "category": "Actualités régionales",
     "publishedAt": "2026-12-21T01:19:49.591Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://airinfoagadez.com/wp-content/uploads/2026/12/FB_IMG_1797805394855.jpg",
     "tags": [
       "Niger",
@@ -18408,7 +18868,7 @@
     "sourceHome": "https://www.lesahel.org",
     "category": "Humanitaire",
     "publishedAt": "2026-12-20T18:55:20.031Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -18428,7 +18888,7 @@
     "sourceHome": "https://www.worldbank.org",
     "category": "Développement",
     "publishedAt": "2026-12-20T18:55:20.031Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -18448,7 +18908,7 @@
     "sourceHome": "https://niger.iom.int",
     "category": "Migration",
     "publishedAt": "2026-12-20T18:55:20.031Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "",
     "tags": [
       "Niger",
@@ -18728,7 +19188,7 @@
     "sourceHome": "https://www.bceao.int",
     "category": "Économie",
     "publishedAt": "2026-12-20T14:45:03.820Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.bceao.int/sites/default/files/inline-images/bceao.png",
     "tags": [
       "Niger",
@@ -18748,7 +19208,7 @@
     "sourceHome": "https://www.bceao.int",
     "category": "Économie",
     "publishedAt": "2026-12-20T14:45:03.820Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.bceao.int/sites/default/files/inline-images/bceao.png",
     "tags": [
       "Niger",
@@ -19168,7 +19628,7 @@
     "sourceHome": "https://www.bceao.int",
     "category": "Économie",
     "publishedAt": "2026-12-20T08:22:52.934Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://www.bceao.int/sites/default/files/inline-images/CPM-Juin-2025.jpg",
     "tags": [
       "Niger",
@@ -19188,7 +19648,7 @@
     "sourceHome": "https://www.tamtaminfo.com",
     "category": "Actualités",
     "publishedAt": "2026-12-20T08:22:52.934Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
+    "collectedAt": "2027-01-02T16:38:15.669Z",
     "imageUrl": "https://tamtaminfo.com/wp-content/uploads/2026/12/FB_IMG_1796402006344.jpg",
     "tags": [
       "Niger",
@@ -19537,466 +19997,6 @@
     ],
     "region": "Niger",
     "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-6f6144573f0b",
-    "title": "Jordan to execute three men for deadly church attack, state media say",
-    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : Jordan to execute three men for deadly church attack, state media say. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Al Jazeera Niger",
-    "sourceUrl": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say",
-    "sourceHome": "https://www.aljazeera.com",
-    "category": "Actualités internationales",
-    "publishedAt": "2026-12-20T02:13:26.352Z",
-    "collectedAt": "2026-12-20T02:13:26.352Z",
-    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b27181e24-1797724190.jpg?resize=1920%2C1440",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités internationales"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-f4c3ca856505",
-    "title": "NIGER | Protection des droits des personnes en mobilité : Agadez accueille la 7ème édition du Festival Ajapama Kodo",
-    "summary": "Cette information a été repérée depuis Aïr Info. Elle concerne : NIGER | Protection des droits des personnes en mobilité : Agadez accueille la 7ème édition du Festival Ajapama Kodo. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Aïr Info",
-    "sourceUrl": "https://airinfoagadez.com/2026/12/19/niger-protection-des-droits-des-personnes-en-mobilite-agadez-accueille-la-7eme-edition-du-festival-ajapama-kodo/",
-    "sourceHome": "https://www.airinfoagadez.com",
-    "category": "Actualités régionales",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://airinfoagadez.com/wp-content/uploads/2026/12/FB_IMG_1797711351397-80x60.jpg",
-    "tags": [
-      "Niger",
-      "Agadez",
-      "Actualités régionales"
-    ],
-    "region": "Agadez",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-e89072f3f97a",
-    "title": "Le Ministre du Commerce et de l'Industrie Seydou ASMAN, a effectué ce Mercredi 07 Février 2024 , des visites au niveau de plusieurs unités industrielles et magasins de stockage des produits de premières nécessités basés dans la capitale",
-    "summary": "Cette information a été repérée depuis Secrétariat Général du Gouvernement. Elle concerne : Le Ministre du Commerce et de l'Industrie Seydou ASMAN, a effectué ce Mercredi 07 Février 2024 , des visites au niveau de plusieurs unités industrielles et magasins de stockage des produits de premières nécessités basés dans la capitale. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Secrétariat Général du Gouvernement",
-    "sourceUrl": "https://www.sgg.ne/index.php/39-le-ministre-du-commerce-et-de-lindustrie-seydou-asman-a-effectue-ce-mercredi-07-fevrier-2024-des-visites-au-niveau-de-plusieurs-unites-industrielles-et-magasins-de-stockage-des-produits-de-premieres-necessites-bases-dans-la-capitale",
-    "sourceHome": "https://www.sgg.ne",
-    "category": "Gouvernement",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2026-12-30T08:41:44.345Z",
-    "imageUrl": "https://www.sgg.ne/images/banners/ban-bon-2.png",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Gouvernement"
-    ],
-    "region": "Niger",
-    "importance": 3,
-    "isSample": false
-  },
-  {
-    "id": "news-49ad2da587b9",
-    "title": "Le Ministre du Commerce et de l'Industrie, Seydou ASMAN a reçu en audience ce mardi 09 Janvier 2024, M. Issa MAJID MANSOUR, le Ministre Libyen des Affaires Étrangères, chargé des Affaires Africaines",
-    "summary": "Cette information a été repérée depuis Secrétariat Général du Gouvernement. Elle concerne : Le Ministre du Commerce et de l'Industrie, Seydou ASMAN a reçu en audience ce mardi 09 Janvier 2024, M. Issa MAJID MANSOUR, le Ministre Libyen des Affaires Étrangères, chargé des Affaires Africaines. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Secrétariat Général du Gouvernement",
-    "sourceUrl": "https://www.sgg.ne/index.php/38-le-ministre-du-commerce-et-de-lindustrie-seydou-asman-a-recu-en-audience-ce-mardi-09-janvier-2024-m-issa-majid-mansour-le-ministre-libyen-des-affaires-etrangeres-charge-des-affaires-africaines",
-    "sourceHome": "https://www.sgg.ne",
-    "category": "Gouvernement",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2026-12-30T08:41:44.345Z",
-    "imageUrl": "https://www.sgg.ne/images/banners/ban-bon-2.png",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Gouvernement"
-    ],
-    "region": "Niger",
-    "importance": 3,
-    "isSample": false
-  },
-  {
-    "id": "news-254db15b095f",
-    "title": "Ce jeudi 16 novembre 2023, le MINISTRE du Commerce et de l'Industrie SEYDOU ASMAN, a présidé au centre Incubateur de l'Université Abdou Moumouni (UAM) de Niamey, l'ouverture d'un atelier de renforcement des capacités des enseignants- chercheurs, chercheur",
-    "summary": "Cette information a été repérée depuis Secrétariat Général du Gouvernement. Elle concerne : Ce jeudi 16 novembre 2023, le MINISTRE du Commerce et de l'Industrie SEYDOU ASMAN, a présidé au centre Incubateur de l'Université Abdou Moumouni (UAM) de Niamey, l'ouverture d'un atelier de renforcement des capacités des enseignants- chercheurs, chercheur. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Secrétariat Général du Gouvernement",
-    "sourceUrl": "https://www.sgg.ne/index.php/37-ce-jeudi-16-novembre-2023-le-ministre-du-commerce-et-de-lindustrie-seydou-asman-a-preside-au-centre-incubateur-de-luniversite-abdou-moumouni-uam-de-niamey-louverture-dun-atelier-de-renforcement-des-capacites-des-enseignants-chercheurs-chercheur",
-    "sourceHome": "https://www.sgg.ne",
-    "category": "Éducation",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2026-12-30T08:41:44.345Z",
-    "imageUrl": "https://www.sgg.ne/images/banners/ban-bon-2.png",
-    "tags": [
-      "Niger",
-      "Niamey",
-      "Éducation"
-    ],
-    "region": "Niamey",
-    "importance": 3,
-    "isSample": false
-  },
-  {
-    "id": "news-b00edd28973e",
-    "title": "Dosso : Préparatifs du « Trophée de la Nation, Acte 2 » : l’AS Galaxie de Dosso s’impose face à JBS de Niamey en match amical",
-    "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : Dosso : Préparatifs du « Trophée de la Nation, Acte 2 » : l’AS Galaxie de Dosso s’impose face à JBS de Niamey en match amical. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Agence Nigérienne de Presse",
-    "sourceUrl": "https://anp.ne/dosso-preparatifs-du-trophee-de-la-nation-acte-2-las-galaxie-de-dosso-simpose-face-a-jbs-de-niamey-en-match-amical/",
-    "sourceHome": "https://www.anp.ne",
-    "category": "Actualités",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2026-12-25T14:37:32.499Z",
-    "imageUrl": "https://anp.ne/wp-content/uploads/2026/12/1000009081-120x86.jpg",
-    "tags": [
-      "Niger",
-      "Niamey",
-      "Actualités"
-    ],
-    "region": "Niamey",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-3f1da886d9f2",
-    "title": "Course hippique : Le cheval Artemis d’une écurie de Niamey remporte le Prix du Gouverneur de la Région de Tahoua",
-    "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : Course hippique : Le cheval Artemis d’une écurie de Niamey remporte le Prix du Gouverneur de la Région de Tahoua. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Agence Nigérienne de Presse",
-    "sourceUrl": "https://anp.ne/course-hippique-le-cheval-artemis-dune-ecurie-de-niamey-remporte-le-prix-du-gouverneur-de-la-region-de-tahoua/",
-    "sourceHome": "https://www.anp.ne",
-    "category": "Actualités",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2026-12-24T06:35:42.209Z",
-    "imageUrl": "https://anp.ne/wp-content/uploads/2026/12/fc43977a-3b12-41a2-bd75-ea1c9ae6dc98-120x86.jpg",
-    "tags": [
-      "Niger",
-      "Niamey",
-      "Actualités"
-    ],
-    "region": "Niamey",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-5af778088c75",
-    "title": "Journée mondiale de l’enfance : Le Premier ministre reçoit les doléances des enfants et s’engage à les transmettre au Chef de l’État Tiani",
-    "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : Journée mondiale de l’enfance : Le Premier ministre reçoit les doléances des enfants et s’engage à les transmettre au Chef de l’État Tiani. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Agence Nigérienne de Presse",
-    "sourceUrl": "https://anp.ne/journee-mondiale-de-lenfance-le-premier-ministre-recoit-les-doleances-des-enfants-et-sengage-a-les-transmettre-au-chef-de-letat-tiani/",
-    "sourceHome": "https://www.anp.ne",
-    "category": "Actualités",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2026-12-22T06:13:59.077Z",
-    "imageUrl": "https://anp.ne/wp-content/uploads/2026/12/1000008308-120x86.jpg",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-21c82b756645",
-    "title": "La Ministre de l’éducation visite l’École primaire Nord-Faisceau 3 de Niamey dans le cadre de l’initiative « Une semaine, une école »",
-    "summary": "Cette information a été repérée depuis Agence Nigérienne de Presse. Elle concerne : La Ministre de l’éducation visite l’École primaire Nord-Faisceau 3 de Niamey dans le cadre de l’initiative « Une semaine, une école ». Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Agence Nigérienne de Presse",
-    "sourceUrl": "https://anp.ne/la-ministre-de-leducation-visite-lecole-primaire-nord-faisceau-3-de-niamey-dans-le-cadre-de-linitiative-une-semaine-une-ecole/",
-    "sourceHome": "https://www.anp.ne",
-    "category": "Éducation",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2026-12-20T22:12:47.980Z",
-    "imageUrl": "https://anp.ne/wp-content/uploads/2026/12/IMG_4481-120x86.jpg",
-    "tags": [
-      "Niger",
-      "Niamey",
-      "Éducation"
-    ],
-    "region": "Niamey",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-a1a4cbff12ec",
-    "title": "Niger : �� Maï Lallé, dans la région de Zinder, MSF accompagne les femmes enceintes et les jeunes enfants",
-    "summary": "Cette information a été repérée depuis Aïr Info. Elle concerne : Niger : �� Maï Lallé, dans la région de Zinder, MSF accompagne les femmes enceintes et les jeunes enfants. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Aïr Info",
-    "sourceUrl": "https://airinfoagadez.com/2026/12/16/niger-a-mai-lalle-dans-la-region-de-zinder-msf-accompagne-les-femmes-enceintes-et-les-jeunes-enfants/",
-    "sourceHome": "https://www.airinfoagadez.com",
-    "category": "Actualités régionales",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2026-12-20T22:12:47.980Z",
-    "imageUrl": "https://airinfoagadez.com/wp-content/uploads/2026/12/IMG-20261216-WA0022-80x60.jpg",
-    "tags": [
-      "Niger",
-      "Zinder",
-      "Actualités régionales"
-    ],
-    "region": "Zinder",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-342c679fbdd3",
-    "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Al Jazeera Niger",
-    "sourceUrl": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
-    "sourceHome": "https://www.aljazeera.com",
-    "category": "Actualités internationales",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2026-12-20T08:22:52.934Z",
-    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=770%2C513&quality=80",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités internationales"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-60174bb1c9a7",
-    "title": "French police arrest hundreds as cost-of-living protests sweep country",
-    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : French police arrest hundreds as cost-of-living protests sweep country. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Al Jazeera Niger",
-    "sourceUrl": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests",
-    "sourceHome": "https://www.aljazeera.com",
-    "category": "Actualités internationales",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2026-12-20T02:13:26.352Z",
-    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26a38a8488-1797694346.jpg?resize=770%2C513&quality=80",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités internationales"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-2febfc939ad8",
-    "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : Houthis claim strikes on Saudi power stations, urge port evacuations. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Al Jazeera Niger",
-    "sourceUrl": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
-    "sourceHome": "https://www.aljazeera.com",
-    "category": "Actualités internationales",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2026-12-20T02:13:26.352Z",
-    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=770%2C513&quality=80",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités internationales"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-dff4289b6e7b",
-    "title": "Israeli police call for calm as protest against Eisenkot government turns violent",
-    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : Israeli police call for calm as protest against Eisenkot government turns violent. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Al Jazeera Niger",
-    "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?update=5261320",
-    "sourceHome": "https://www.aljazeera.com",
-    "category": "Actualités internationales",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2026-12-19T23:22:58.682Z",
-    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797707735.jpg?resize=1920%2C1440",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités internationales"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-9bac56d784d1",
-    "title": "Watch: Israel imposes sweeping movement restrictions across West Bank",
-    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : Watch: Israel imposes sweeping movement restrictions across West Bank. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Al Jazeera Niger",
-    "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?update=5261323",
-    "sourceHome": "https://www.aljazeera.com",
-    "category": "Actualités internationales",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2026-12-19T23:22:58.682Z",
-    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797707735.jpg?resize=1920%2C1440",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités internationales"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-86f43a170024",
-    "title": "Air strikes target Houthi-held Sanaa and Mocha as fighting escalates in Yemen",
-    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : Air strikes target Houthi-held Sanaa and Mocha as fighting escalates in Yemen. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Al Jazeera Niger",
-    "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?update=5261295",
-    "sourceHome": "https://www.aljazeera.com",
-    "category": "Humanitaire",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2026-12-19T23:22:58.682Z",
-    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797707735.jpg?resize=1920%2C1440",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Humanitaire"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-e437d1230592",
-    "title": "Photos: Israeli PM Eisenkot calls for calm as right-wing activists protest against his government",
-    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : Photos: Israeli PM Eisenkot calls for calm as right-wing activists protest against his government. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Al Jazeera Niger",
-    "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?update=5261239",
-    "sourceHome": "https://www.aljazeera.com",
-    "category": "Actualités internationales",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2026-12-19T23:22:58.682Z",
-    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797707735.jpg?resize=1920%2C1440",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités internationales"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-9d54d3ee82f9",
-    "title": "Man Utd face Arsenal but Arteta says rivals won’t go down: All to know",
-    "summary": "Cette information a été repérée depuis Al Jazeera Niger. Elle concerne : Man Utd face Arsenal but Arteta says rivals won’t go down: All to know. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Al Jazeera Niger",
-    "sourceUrl": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups",
-    "sourceHome": "https://www.aljazeera.com",
-    "category": "Actualités internationales",
-    "publishedAt": "2026-12-19T23:22:58.682Z",
-    "collectedAt": "2026-12-19T23:22:58.682Z",
-    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-13T143253Z_38712325_UP1EMCD14ERDK_RTRMADP_3_SOCCER-ENGLAND-ARS-BOU-1797714983.jpg?resize=1920%2C1440",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités internationales"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-7b5515ff62cf",
-    "title": "DÉFINITIONS, MÉTHODES ET QUALITÉS",
-    "summary": "Cette information a été repérée depuis Institut National de la Statistique du Niger. Elle concerne : DÉFINITIONS, MÉTHODES ET QUALITÉS. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Institut National de la Statistique du Niger",
-    "sourceUrl": "https://www.stat-niger.org/?page_id=1553",
-    "sourceHome": "https://www.stat-niger.org",
-    "category": "Statistiques",
-    "publishedAt": "2026-12-19T20:27:07.152Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Statistiques"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-82eb24a745cb",
-    "title": "Indice Harmonisé des Prix à la Consommation (IHPC)",
-    "summary": "Cette information a été repérée depuis Institut National de la Statistique du Niger. Elle concerne : Indice Harmonisé des Prix à la Consommation (IHPC). Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Institut National de la Statistique du Niger",
-    "sourceUrl": "https://www.stat-niger.org/?page_id=1558",
-    "sourceHome": "https://www.stat-niger.org",
-    "category": "Statistiques",
-    "publishedAt": "2026-12-19T20:27:07.152Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Statistiques"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-70adc6afa000",
-    "title": "Indice des Prix des Matériaux de Construction (IPMC)",
-    "summary": "Cette information a été repérée depuis Institut National de la Statistique du Niger. Elle concerne : Indice des Prix des Matériaux de Construction (IPMC). Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Institut National de la Statistique du Niger",
-    "sourceUrl": "https://www.stat-niger.org/?page_id=1561",
-    "sourceHome": "https://www.stat-niger.org",
-    "category": "Statistiques",
-    "publishedAt": "2026-12-19T20:27:07.152Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://www.stat-niger.org/wp-content/uploads/2020/10/PRIX_DES_MATERIAUX_DE_CONSTRUCTION-50x27.jpg",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Statistiques"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-dfaa2bc29736",
-    "title": "La semaine sur Kalangou du 19 décembre 2026",
-    "summary": "Cette information a été repérée depuis Studio Kalangou. Elle concerne : La semaine sur Kalangou du 19 décembre 2026. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Studio Kalangou",
-    "sourceUrl": "https://www.studiokalangou.org/143644-niger-68%e1%b5%89-anniversaire-republique-situation-migratoire-agadez-reglementation-mediasbre-2026",
-    "sourceHome": "https://www.studiokalangou.org",
-    "category": "Actualités",
-    "publishedAt": "2026-12-19T20:27:07.152Z",
-    "collectedAt": "2027-01-02T09:38:26.795Z",
-    "imageUrl": "https://www.studiokalangou.org/wp-content/uploads/2026/12/drapeau_niger.jpg",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Actualités"
-    ],
-    "region": "Niger",
-    "importance": 2,
-    "isSample": false
-  },
-  {
-    "id": "news-2cc3a3c4535e",
-    "title": "Le Ministre du Commerce et de l'Industrie M. SEYDOU ASMAN a reçu dans l'après-midi de ce lundi 27 Novembre 2023, à son cabinet, une délégation d’investisseurs privés chinois",
-    "summary": "Cette information a été repérée depuis Secrétariat Général du Gouvernement. Elle concerne : Le Ministre du Commerce et de l'Industrie M. SEYDOU ASMAN a reçu dans l'après-midi de ce lundi 27 Novembre 2023, à son cabinet, une délégation d’investisseurs privés chinois. Consultez la source originale pour lire le contenu complet.",
-    "sourceName": "Secrétariat Général du Gouvernement",
-    "sourceUrl": "https://www.sgg.ne/index.php/36-le-ministre-du-commerce-et-de-lindustrie-m-seydou-asman-a-recu-dans-lapres-midi-de-ce-lundi-27-novembre-2023-a-son-cabinet-une-delegation-d-investisseurs-prives-chinois",
-    "sourceHome": "https://www.sgg.ne",
-    "category": "Gouvernement",
-    "publishedAt": "2026-12-19T20:27:07.152Z",
-    "collectedAt": "2026-12-30T08:41:44.345Z",
-    "imageUrl": "https://www.sgg.ne/images/banners/ban-bon-2.png",
-    "tags": [
-      "Niger",
-      "Niger",
-      "Gouvernement"
-    ],
-    "region": "Niger",
-    "importance": 3,
     "isSample": false
   }
 ]
